@@ -1,1 +1,3 @@
-:toc:
+:toc: macro
+:toc-title:
+:toclevels: 99
