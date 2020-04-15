@@ -9,3 +9,4 @@ TBD
 * Sundials v 5. Very different NVector for threads and mpi. NEURON currently uses homemade implementations for these. See branch cvode3. A subbranch, idainit, is much more robust for IDA initialization but comes at a cost of an extra algebraic variable for each extracellular layer, i.e. vm = vi - ve .
 * The newabi3 branch is stuck. See issue #338 . The latest CYTHON that supports translation with
 ```#define Py_LIMITED_API``` generates many errors during compilation of the CYTHON \*.cpp files generated from the \*.pyx files in the rxd module.
+* Very much need a debian installer that deals properly with dependencies. CMake allows a good start on this.
