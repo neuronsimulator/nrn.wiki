@@ -5,3 +5,5 @@ Place: Zoom
 ## Agenda
 
 TBD
+* What to do about readline? (see issue #451). A tentative solution is in branch nrn-rl-getc .
+* Sundials v 5. Very different NVector for threads and mpi. NEURON currently uses homemade implementations for these. See branch cvode3. A subbranch, idainit, is much more robust for IDA initialization but comes at a cost of an extra algebraic variable for each extracellular layer, i.e. vm = vi - ve .
