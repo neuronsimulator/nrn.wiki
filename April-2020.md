@@ -9,11 +9,11 @@ Place: Zoom
 * New NEURON python wheels (5 mins)
 * Distro packaging (.deb, .rpm, ...) (5 mins)
   * Very much need a debian installer that deals properly with dependencies. CMake allows a good start on this.
-* Channel/Cell level validation efforts for NEURON/CoreNEURON/NMODL (5 - 10 mins)
 * Concrete plan for NEURON version 8.0 (5 mins)
 * Documentation integration : 5 mins
   * Current Status
   * Next Steps : How / When
+* Channel/Cell level validation efforts for NEURON/CoreNEURON/NMODL (5 - 10 mins)
 * Software Engineering of NEURON codebase: (5-10 mins)
   - practicalities
   - How / When
