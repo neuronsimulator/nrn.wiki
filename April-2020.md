@@ -4,6 +4,7 @@ Place: Zoom
 
 ## Agenda
 
+* Welcome & defining the scope of these meetings
 * New NEURON python wheels (5 mins)
 * Distro packaging (.deb, .rpm, ...) (5 mins)
   * Very much need a debian installer that deals properly with dependencies. CMake allows a good start on this.
