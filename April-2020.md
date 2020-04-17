@@ -26,3 +26,6 @@ Place: Zoom
 * github milestones - a quick tutorial (2 min)
   * A brief introduction on how to use github milestones to structure our work and prioritize issues
 
+## Meeting Minutes
+
+Supporting [slides](https://docs.google.com/presentation/d/1WfE81cNtrPvT5MGiq2suX0Ua-dj6-oD6qDHqEt-rDzY/edit?usp=sharing)
