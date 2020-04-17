@@ -17,6 +17,8 @@ The NEURON developers organized a meeting via zoom to discuss matters related to
 - Nicolas Cornu
 - Alessandro Cattabiani
 
+Supporting [slides](https://docs.google.com/presentation/d/1wCNIZxfCT_sQ66f5e4gpb6sGV2RRqicc6H-IhoCtYh8/edit?usp=sharing)
+
 ## NEURON build system
 - CMake now stable in master along with Autotools
 - Michael Hines: Autotools will be deprecated in near future.
