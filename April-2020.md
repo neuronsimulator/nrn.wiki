@@ -52,8 +52,8 @@ Time: 17.3.2020, 16:00 CEST; 10:00 EST Place: Zoom
 * Mainak Jas
 
 ## Discussion
-* OW: Agenda and meetings in github wiki
-* OW: Goal of meeting to inform new developers and people interested. Towards the end we can discuss and take decisions
+* OA: Agenda and meetings in github wiki
+* OA: Goal of meeting to inform new developers and people interested. Towards the end we can discuss and take decisions
 * WK: Core simulation interested in joining future meetings and working with NEURON
 
 ## NEURON News
