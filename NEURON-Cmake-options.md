@@ -1,0 +1,247 @@
+The NEURON build system now uses cmake as of version 7.8 circa Nov 2019.
+The previous autotools (./configure) build system is still supported for
+the time being but any features that use submodules would need to build
+those separately.
+```
+git clone https://github.com/neuronsimulator/nrn nrn
+cd nrn
+mkdir build
+cd build
+cmake .. # default install to /usr/local
+make -j
+sudo make -j install
+```
+The ```-j``` option to make invokes a parallel make using all available cores.
+This is often very much faster than a single process make. One can add a number
+after the ```-j``` (e.g. ```make -j 6```) to specify the maximum number of processes
+to use. This can be useful if there is the possibility of running out of memory.
+
+Sadly, there is no equivalent in cmake to the autotool's ```./configure --help```
+to list all the options. The closest is
+```cmake .. -LH```
+which runs ```cmake ..``` as above and lists the cache variables along with help
+strings which are not marked as INTERNAL or ADVANCED. Alternatively,
+```
+ccmake ..
+```
+allows one to interactively inspect cached variables.
+In the build folder, ```cmake -LH``` (missing <path-to-source) will not
+run cmake, but if there is a ```CMakeCache.txt``` file, the cache variables
+will be listed.
+
+The above default ```cmake ..``` specifies a default installation location
+and build type, and includes (or leaves out) the following major
+functional components.
+```
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local \
+  -DCMAKE_BUILD_TYPE=RelWithDebInfo \
+  -DNRN_ENABLE_INTERVIEWS=ON \
+  -DNRN_ENABLE_MPI=ON \
+  -DNRN_ENABLE_PYTHON=ON \
+  -DNRN_ENABLE_CORENEURON=OFF \
+```
+Cmake option values persist with subsequent invocations of cmake unless
+explicitly changed by specifying arguments to cmake (or by modifying them
+with ccmake). It is intended that all build dependencies are taken into
+account so that it is not necessary to start fresh with an empty build
+folder when modifying cmake arguments. However, there may be unknown
+exceptions to this (bugs) so in case of problems it is generally sufficient
+to delete all contents of the build folder and start again with the desired
+cmake arguments.
+
+# General options:
+
+First arg is always ```<path-to-source>``` which is the path (absolute or relative)
+to the top level nrn folder (e.g. cloned from github). It is very common
+to create a folder named ```build``` in the top level nrn folder and run cmake
+in that. e.g.
+```
+cd nrn
+mkdir build
+cd build
+cmake .. <more args>
+```
+
+### CMAKE_INSTALL_PREFIX:PATH=<path-where-nrn-should-be-installed>
+// Install path prefix, prepended onto install directories.  
+This can be a full path or relative. Default is /usr/local .
+A common install folder is 'install' in the build folder. e.g.
+```
+-DCMAKE_INSTALL_PREFIX=install
+```
+so that the installation folder is ```.../nrn/build/install``` .
+In this case the user should prepend ```.../nrn/build/install/bin``` to PATH
+and it may be useful to ```export PYTHONPATH=.../nrn/build/install/lib/python```
+where in each case ```...``` is the full path prefix to nrn.
+
+### CMAKE_BUILD_TYPE:STRING=RelWIthDebInfo 
+// Empty or one of Custom;Debug;Release;RelWithDebInfo;Fast.  
+  RelWithDebInfo means to compile using -O2 -g options.
+  Debug means to compile with just -g (and optimization level -O0)
+  This is very useful for debugging with gdb as, otherwise, local
+variables may be optimized away that are useful to inspect.
+  Release means to compile with -O2 -DNDEBUG. The latter eliminates assert
+statements.
+  Custom requires that you specify flags with CMAKE_C_FLAGS and CMAKE_CXX_FLAGS
+  Fast requires that you specify flags as indicated in nrn/cmake/ReleaseDebugAutoFlags.cmake
+  Custom and Fast depend on specific compilers and (super)computers and are tailored to those
+machines. See nrn/cmake/ReleaseDebugAutoFlags.cmake
+
+# InterViews options:
+
+### NRN_ENABLE_INTERVIEWS:BOOL=ON
+// Enable GUI with INTERVIEWS  
+  Unless you specify IV_DIR, InterViews will be automatically cloned as
+a subproject, built, and installed in CMAKE_INSTALL_PREFIX.
+
+### IV_DIR:PATH=<path-to-external-installation-of-interviews>
+// The directory containing a CMake configuration file for iv.  
+  IV_DIR is the install location of iv and the directory actually containing
+  the cmake configuration files is IV_DIR/share/cmake
+  This is useful when you have many clones of nrn for different development
+purposes and wish to use a single independent InterViews installation
+for many/all of them. E.g. I generally invoke
+-DIV_DIR=$HOME/neuron/ivcmake/ld/install
+
+### IV_ENABLE_SHARED:BOOL=OFF
+// Build libraries shared or static  
+  I generally build InterViews static. The nrn build will then incorporate
+  all of InterViews into libnrniv.so
+
+### IV_ENABLE_X11_DYNAMIC:BOOL=OFF
+// dlopen X11 after launch  
+  This is most useful for building Mac distributions where XQuartz (X11) may 
+  not be installed on the user's machine and the user does not require
+  InterViews graphics. If XQuartz is subsequently installed, InterViews graphics
+  will suddenly be available.
+
+### IV_ENABLE_X11_DYNAMIC_MAKE_HEADERS:BOOL=OFF
+// Remake the X11 dynamic .h files.  
+  Don't use this. The scripts are very brittle and X11 is very stable.
+  If it is ever necessary to remake the X11 dynamic .h files, I will
+  do so and push them to the https://github.com/neuronsimulator/iv respository.
+
+# MPI options:
+
+### NRN_ENABLE_MPI:BOOL=ON
+// Enable MPI support  
+  Requires an MPI installation, e.g. openmpi or mpich
+
+### NRN_ENABLE_MPI_DYNAMIC:BOOL=OFF
+// Enable dynamic MPI library support  
+  This is mostly useful for binary distibutions where MPI may or may not
+  exist on the target machine.
+
+### NRN_MPI_DYNAMIC:STRING=
+// semicolon (;) separated list of MPI bin directories to build against.  
+Default to first found mpi)
+  Currently only one MPI bin directory is allowed. The current implementation
+  is not capable figuring out which mpi implementation (e.g. openmpi or mpich)
+  has been dynamically loaded and then dynamically loading the correct interface
+  library. This option is ignored unless NRN_ENABLE_MPI_DYNAMIC=ON
+
+# Python options:
+
+### NRN_ENABLE_PYTHON:BOOL=ON
+// Enable Python interpreter support (default python3, fallback to python)  
+
+### NRN_ENABLE_PYTHON_DYNAMIC:BOOL=OFF
+// Enable dynamic Python version support  
+  This is mostly useful for binary distributions where it is unknown which
+  version, if any, of python exists on the target machine.
+
+### NRN_PYTHON_DYNAMIC:STRING=
+// semicolon (;) separated list of python executables to create interfaces. (default python3)  
+  If the string is empty use the python specified by PYTHON_EXECUTABLE
+  or else the default python. Binary distibutions often specify a list
+  of python versions so that if any one of them is available on the
+  target machine, NEURON + Python will be fully functional. Eg. the
+  mac package build script on my machine, nrn/bldnrnmacpkgcmake.sh uses
+  -DNRN_PYTHON_DYNAMIC="python2.7;python3.6;python3.7;python3.8"
+  This option is ignored unless NRN_ENABLE_PYTHON_DYNAMIC=ON
+
+### PYTHON_EXECUTABLE:PATH=
+  Use this python instead of the python cmake finds by default.  
+  Must be a full path. I generally use -DPYTHON_EXECUTABLE=`which python3.7`
+
+### NRN_ENABLE_MODULE_INSTALL:BOOL=ON
+// Enable installation of NEURON Python module  
+  By default, the neuron module is intalled in CMAKE_INSTALL_PREFIX/lib/python
+
+### NRN_MODULE_INSTALL_OPTIONS:STRING=--home=/usr/local
+// setup.py options, everything after setup.py install  
+  To install in site-packages use an empty string -DNRN_MODULE_INSTALL_OPTIONS=""
+  This option is (or should be) ignored unless NRN_ENABLE_MODULE_INSTALL=ON.
+
+### NRN_ENABLE_RX3D:BOOL=ON
+// Enable rx3d support  
+  No longer any reason to turn this off as build time is not significantly
+increased due to compiling cython generated files with -O0 by default.
+
+### NRN_RX3D_OPT_LEVEL:STRING=0
+// Optimization level for Cython generated files (non-zero may compile slowly)  
+  It is not clear to me if -O0 has significantly less performance than -O2.
+  Binary distributions are (or should be) built with
+  -DNRN_RX3D_OPT_LEVEL=2
+
+# CoreNEURON options:
+
+### NRN_ENABLE_CORENEURON:BOOL=OFF
+// Enable CoreNEURON support  
+   If ON and no argument pointing to an external installation, CoreNEURON
+will be cloned as a submodule along with all its NMODL submodule dependencies.
+
+### NRN_ENABLE_MOD_COMPATIBILITY:BOOL=OFF
+// Enable CoreNEURON compatibility for MOD files  
+  CoreNEURON does not allow the common NEURON THREADSAFE promotion of
+GLOBAL variables that appear on the right hand side of assignment statments
+to become thread specific variables. This option is
+automatically turned on if NRN_ENABLE_CORENEURON=ON.
+
+There are a large number of cmake arguments specific to a CoreNEURON
+build that are explained in ???.
+
+# Occasionally useful advanced options:
+
+See all the options with ```cmake ..``` in the build folder. They are
+also in the CMakeCache.txt file.
+
+### CMAKE_C_COMPILER:FILEPATH=/usr/bin/cc
+//C compiler  
+  On the mac, prior to knowing about
+  ```export SDK_ROOT=$(xcrun -sdk macosx --show-sdk-path)```
+  I got into the habit of
+  ```-DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++```
+  to avoid the problem of gcc not being able to find stdio.h when
+  python was compiling inithoc.cpp
+
+### CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+//C plus plus compiler  
+
+### Readline_ROOT_DIR:PATH=/usr
+//Path to a file.  
+  If cmake can't find readline and you don't want the nrn internal version, you
+can give this hint as to where it is.
+
+# Miscellaneous Rarely used options specific to NEURON:
+
+### NRN_ENABLE_DISCRETE_EVENT_OBSERVER:BOOL=ON
+// Enable Observer to be a subclass of DiscreteEvent  
+
+### NRN_ENABLE_LEGACY_FR:BOOL=ON
+// Use original faraday, R, etc. instead of 2019 nist constants 
+
+### NRN_ENABLE_MECH_DLL_STYLE:BOOL=ON
+// Dynamically load nrnmech shared library  
+
+### NRN_ENABLE_MEMACS:BOOL=OFF
+// Enable use of memacs  
+
+### NRN_ENABLE_SHARED:BOOL=ON
+// Build shared libraries (otherwise static library)  
+
+### NRN_ENABLE_THREADS:BOOL=ON
+// Allow use of Pthreads  
+
+### NRN_USE_REL_RPATH=OFF
+  Turned on when creating python wheels.
