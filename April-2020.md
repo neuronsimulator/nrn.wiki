@@ -62,7 +62,7 @@ Time: 17.3.2020, 16:00 CEST; 10:00 EST Place: Zoom
 * Testing new NEURON python wheels
 * BL: Are Windows targeted? PK/FP: Not yet, in the future
 * pip install neuron will give you fully functional NEURON (like numpy and all python packages) including nrnivmodl. The only thing expected is a compiler available and all should work.
-* Ted: Windows compatibility is essential if (1) this is to be used by garden variety neuroscientists, and (2) courses are to be accessible to non-experts PK: agree, let's discuss that as well
+* TC: Windows compatibility is essential if (1) this is to be used by garden variety neuroscientists, and (2) courses are to be accessible to non-experts PK: agree, let's discuss that as well
 * In the future we can include more packages like IV, then MPI and others.
 * Shipping NEURON with MPI is essential to run parallelized code and simulations with large circuits. It is also needed during testing and NEURON courses.
 * BC: Just want to add the HNN use case (hnn.brown.edu), we need MPI, but we install the openmpi package for the native OS. PK: We will take care of that.
@@ -94,7 +94,7 @@ Time: 17.3.2020, 16:00 CEST; 10:00 EST Place: Zoom
 * AC: Two different suggestions: 1. Use a standard configuration to run with NEURON/CoreNEURON the mod files generated and compare the traces with sqrt error to validate the results. 2. Use nmodl/modc and treat binary files as black boxes and compare the results.
 * BL: Randomized input and quality check. NetPyNE keeps old NEURON versions for reproducibility.
 * BL: Compare traces and find out if there is small error between them.
-* Ted: We need to define the test problems. Make sure that there is no way to diverge exponentially by a small error. We need to come up with a set of test problems to evaluate.
+* TC: We need to define the test problems. Make sure that there is no way to diverge exponentially by a small error. We need to come up with a set of test problems to evaluate.
 * One spike might change the spikes in the future a lot. Reference to: https://paperpile.com/shared/12mlem
 * FP: Create mode of output in NEURON only for validation. BL: Something similar is done in NetPyNE.
 * OA: Networks are scary so maybe we should focus in single cells and then networks.
