@@ -140,11 +140,12 @@ openmpi which cannot be mixed with mpich.
   exist on the target machine.
 
 ### NRN_MPI_DYNAMIC:STRING=
-// semicolon (;) separated list of MPI bin directories to build against. Default to first found mpi)  
-  Currently only one MPI bin directory is allowed. The current implementation
-  is not capable figuring out which mpi implementation (e.g. openmpi or mpich)
-  has been dynamically loaded and then dynamically loading the correct interface
-  library. This option is ignored unless NRN_ENABLE_MPI_DYNAMIC=ON
+// semicolon (;) separated list of MPI include directories to build against. Default to first found mpi)  
+Cmake knows about openmpi, mpich, mpt, and msmpi. The dynamic loader for linux tries to load libmpi.so and if that fails, libmpich.so (the latter is good for cray mpi). The system then checks to see if a specific symbol exists in the libmpi... and determines whether to  load the libnrnmp_xxx.so for openmpi, mpich, or mpt. To make binary installers good for openmpi and mpich, I use
+```
+-DNRN_MPI_DYNAMIC="/usr/local/include/;/home/hines/soft/mpich/include"
+```
+   This option is ignored unless NRN_ENABLE_MPI_DYNAMIC=ON
 
 # Python options:
 
