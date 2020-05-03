@@ -234,6 +234,14 @@ also in the CMakeCache.txt file. Following is a definitely incomplete list.
   to avoid the problem of gcc not being able to find stdio.h when
   python was compiling inithoc.cpp
 
+### CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+//C plus plus compiler  
+
+### Readline_ROOT_DIR:PATH=/usr
+//Path to a file.  
+  If cmake can't find readline and you don't want the nrn internal version, you
+can give this hint as to where it is.
+
 ### NRN_ENABLE_TESTS:BOOL=OFF
 // Enable unit tests  
 Clones the submodule catch2 from https://github.com/catchorg/Catch2.git and after a build using 
@@ -248,14 +256,6 @@ Also need to ```pip install cmake-format=0.6.0 --user```.
 After a build using ```make``` can reformat cmake files with ```make cmake-format```
 See nrn/CONTRIBUTING.md for further details.
 How does one reformat a specific cmake file?
-
-### CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
-//C plus plus compiler  
-
-### Readline_ROOT_DIR:PATH=/usr
-//Path to a file.  
-  If cmake can't find readline and you don't want the nrn internal version, you
-can give this hint as to where it is.
 
 # Miscellaneous Rarely used options specific to NEURON:
 
