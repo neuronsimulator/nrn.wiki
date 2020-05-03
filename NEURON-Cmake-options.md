@@ -234,6 +234,21 @@ also in the CMakeCache.txt file. Following is a definitely incomplete list.
   to avoid the problem of gcc not being able to find stdio.h when
   python was compiling inithoc.cpp
 
+### NRN_ENABLE_TESTS:BOOL=OFF
+// Enable unit tests  
+Clones the submodule catch2 from https://github.com/catchorg/Catch2.git and after a build using 
+```make``` can run the tests with ```make test```.
+May also need to ```pip install pytest```
+If a test fails, how does one examine it in more detail?
+
+### NEURON_CMAKE_FORMAT:BOOL=OFF
+// Enable CMake code formatting  
+Clones the submodule coding-conventions from https://github.com/BlueBrain/hpc-coding-conventions.git.
+Also need to ```pip install cmake-format=0.6.0 --user```.
+After a build using ```make``` can reformat cmake files with ```make cmake-format```
+See nrn/CONTRIBUTING.md for further details.
+How does one reformat a specific cmake file?
+
 ### CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
 //C plus plus compiler  
 
