@@ -287,3 +287,13 @@ nrniv -python
 
 ### NRN_USE_REL_RPATH=OFF
   Turned on when creating python wheels.  
+
+### NRN_ENABLE_BINARY_SPECIAL:BOOL=OFF
+// Build binary special  
+nrnivmodl by default creates shell script called 'special' which runs nrniv and specifies the argument
+```-dll /path/to/libnrnmech.so``` or whatever the name is of the shared library created by nrnivmodl.
+This option forces nrnivmodl to create a binary version of special that can be run, for example, with gdb or valgrind.
+
+### NRN_ENABLE_INTERNAL_READLINE:BOOL=OFF
+// Use internal Readline library shipped with NEURON  
+Forces use of the readline code distributed with NEURON even if there is a system supplied readline.
