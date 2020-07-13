@@ -4,4 +4,5 @@
   * [April 2020](https://github.com/neuronsimulator/nrn/wiki/April-2020)
   * [May 2020](https://github.com/neuronsimulator/nrn/wiki/May-2020)
   * [June 2020](https://github.com/neuronsimulator/nrn/wiki/June-2020)
+  * [July 2020](https://github.com/neuronsimulator/nrn/wiki/July-2020)
 * [NEURON Cmake options](https://github.com/neuronsimulator/nrn/wiki/NEURON-Cmake-options)
