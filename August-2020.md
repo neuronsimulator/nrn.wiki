@@ -6,7 +6,8 @@ Place: Zoom
 ## Agenda - TBD
 
 * skbuild? 
-* NeuroGPU? 
+* NeuroGPU?
+* TXD tutorial / presentation at BBP?
 
 
 ## Slides
