@@ -7,7 +7,7 @@ Place: Zoom
 
 * New Members
 * CNS Experience
-* NeuroGPU Presentaiton
+* NeuroGPU Presentation
 * Todo
 * Todo
 * RXD tutorial / presentation at BBP?
