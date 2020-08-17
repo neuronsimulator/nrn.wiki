@@ -7,10 +7,14 @@ Place: Zoom
 
 * New Members
 * CNS Experience
-* ~NeuroGPU Presentation~ (Postponed to September Meeting)
+* 
+* 
+* Random number support in NMODL
+* Vector support in NMODL
 * Todo
 * Todo
 * RXD tutorial / presentation at BBP?
+* ~NeuroGPU Presentation~ (Postponed to September Meeting)
 * ~skbuild?~
 
 ## Slides
