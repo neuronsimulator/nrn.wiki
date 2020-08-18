@@ -5,6 +5,17 @@ Place: Zoom
 
 ## Agenda - TBD
 
+Introduction from "new" members (5 min)
+NEURON News / Announcements (2 min)
+SPARC collaborations (5 min)
+Roy Ben Shalom (8 min)
+? Documentation updates (5 min)
+? NMODL Python Wheels updates (4 min) 
+Can Python wheels use the GPU?
+? NEURON Options : Lazy Loading? (4 min)
+? NEURON + CoreNEURON Integration : Python API #643 (5 min) 
+? NetPyNE + CoreNEURON Integration Status (5 min)
+? Summary of Important Issues (4 min)
 * New Members
 * CNS Experience
 * 
