@@ -12,7 +12,7 @@ Place: Zoom
 * Random number support in NMODL
 * Vector support in NMODL
 * NMODL Python Wheels updates (4 min) 
-** Can Python wheels use the GPU?
+  * Can Python wheels use the GPU?
 * Lazy loading
 * Todo
 * RXD tutorial / presentation at BBP?
