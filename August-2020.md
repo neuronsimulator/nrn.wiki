@@ -11,7 +11,9 @@ Place: Zoom
 * 
 * Random number support in NMODL
 * Vector support in NMODL
-* Todo
+* NMODL Python Wheels updates (4 min) 
+** Can Python wheels use the GPU?
+* Lazy loading
 * Todo
 * RXD tutorial / presentation at BBP?
 * ~NeuroGPU Presentation~ (Postponed to September Meeting)
