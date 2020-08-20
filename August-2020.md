@@ -3,7 +3,7 @@ Place: Zoom
 
 **NOTE**:  Please contact one of the [NEURON dev members](https://github.com/orgs/neuronsimulator/people) for the link if you are interested to join.
 
-## Agenda - TBD
+## Agenda
 
 * Introduction from "new" members (5 min)
 * NEURON News / Announcements (2 min)
@@ -17,14 +17,12 @@ Place: Zoom
 * Summary of Important Issues (4 min)
 ## Slides
 
-TBA
+https://docs.google.com/presentation/d/1TuN7-NBJw54T3pWSM3AceGkfd_PZeRz2QS9RWzn8frs/edit#slide=id.g8a6a71e034_0_50
 
 ## Attendees
 
-TBD
 
 ## Meeting Minutes
 
-TBD
 
 ## Next meeting September 18, 2020, 16:00 CEST; 10:00 EDT
