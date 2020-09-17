@@ -7,6 +7,7 @@ Place: Zoom
 
 * Introduction from "new" members (5 min)
 * NEURON News / Announcements (2 min)
+* Discussion of recent work at BlueBrain where NetCon from different sources to same PointProcess should handle NET_RECEIVE
 * ...
 * Summary of Important Issues (4 min)
 ## Slides
