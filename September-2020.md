@@ -10,7 +10,7 @@ Place: Zoom
 * Recent Changes in NEURON for CoreNEURON integration
 * Discussion of recent work at BlueBrain where NetCon from different sources to same PointProcess should handle NET_RECEIVE
 * Efficient dataset saving from large simulations
-* ...
+* Better backtraces in nrn
 * Summary of Important Issues (4 min)
 ## Slides
 
