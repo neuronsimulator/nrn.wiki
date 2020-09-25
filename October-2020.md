@@ -8,7 +8,7 @@ Place: Zoom
 
 * Introduction from "new" members
 * NEURON News / Announcements
-* ...
+* Add video intros to NEURON
 * Summary of Important Issues
 * Next Meeting
 
