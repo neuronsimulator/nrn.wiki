@@ -10,6 +10,7 @@ Place: Zoom
 * NEURON News / Announcements
 * Add video intros to NEURON
 * Summary of Important Issues
+  * NEURON documentation: point people to github or to the website? Should the website just link to the github.io pages?
 * Next Meeting
 
 ## Slides
