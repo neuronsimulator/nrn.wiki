@@ -11,7 +11,7 @@ Place: Zoom
 * Add video intros to NEURON
 * Summary of Important Issues
   * NEURON documentation: point people to github or to the website? Should the website just link to the github.io pages?
-  * New neuromorphological data format from MBF Bioscience (Microbrightfield) n: [file specification](https://neuromorphological-file-specification.readthedocs.io/en/latest/), [manuscript](https://www.biorxiv.org/content/10.1101/2020.09.22.306670v1), and [forum](https://forums.mbfbioscience.com/c/neuromorphological-file-specification/34)
+  * New neuromorphological data format from MBF Bioscience (Microbrightfield): [file specification](https://neuromorphological-file-specification.readthedocs.io/en/latest/), [manuscript](https://www.biorxiv.org/content/10.1101/2020.09.22.306670v1), and [forum](https://forums.mbfbioscience.com/c/neuromorphological-file-specification/34)
 * Next Meeting
 
 ## Slides
