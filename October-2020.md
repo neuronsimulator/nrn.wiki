@@ -9,6 +9,7 @@ Place: Zoom
 * Introduction from "new" members
 * NEURON News / Announcements
 * Add video intros to NEURON
+* NeuroGPU Presentaiton
 * Summary of Important Issues
   * NEURON documentation: point people to github or to the website? Should the website just link to the github.io pages?
   * Documentation about NEURON usage, documentation about NEURON development, but no documentation about NEURON documentation development?
