@@ -18,7 +18,8 @@ Place: Zoom
   Of the five remaining issues only one should take more than minor effort. I.e. #597 Specify NEURON options after python launch.
 * Next Meeting
 
-## Slides
+## Slides (placheholder)
+https://docs.google.com/presentation/d/1DTYyqhJS78b1VFdEhiUyIT6Gb9opWknVw0YZcMMg26Y/edit
 
 ## Attendees
 
