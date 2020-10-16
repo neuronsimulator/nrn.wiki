@@ -19,7 +19,7 @@ Place: Zoom
 * Next Meeting
 
 ## Slides (placheholder)
-https://docs.google.com/presentation/d/1DTYyqhJS78b1VFdEhiUyIT6Gb9opWknVw0YZcMMg26Y/edit
+https://docs.google.com/presentation/d/1DTYyqhJS78b1VFdEhiUyIT6Gb9opWknVw0YZcMMg26Y/edit#slide=id.p
 
 ## Attendees
 
