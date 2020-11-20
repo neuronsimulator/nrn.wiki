@@ -9,6 +9,7 @@ Place: Zoom
 * Introduction from "new" members
 * NEURON News / Announcements
 * ...
+* 8.0a release
 * Windows CI (2 min)
 * WSL and linux python wheel (2 min)
 * Summary of Important Issues
