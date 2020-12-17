@@ -12,6 +12,7 @@ Place: Zoom
 * 7.8.2 & 8.0a release
 * NEURON CI 
 * Summary of Important Issues
+* Bill: intro to model "credibility"; any interest in supporthing this?
 * Next Meeting
 
 ## Slides
