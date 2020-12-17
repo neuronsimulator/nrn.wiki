@@ -9,4 +9,5 @@
   * [September 2020](https://github.com/neuronsimulator/nrn/wiki/September-2020)
   * [October 2020](https://github.com/neuronsimulator/nrn/wiki/October-2020)
   * [November 2020](https://github.com/neuronsimulator/nrn/wiki/November-2020)
+  * [November 2020](https://github.com/neuronsimulator/nrn/wiki/December-2020)
 * [NEURON Cmake options](https://github.com/neuronsimulator/nrn/wiki/NEURON-Cmake-options)
