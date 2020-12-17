@@ -13,6 +13,8 @@ Place: Zoom
 * NEURON CI 
 * Summary of Important Issues
 * Bill: intro to model "credibility"; any interest in supporthing this?
+* Salva: New A1 and S1 large-scale cortical models
+* Salva: New NetPyNE tutorial using Jupyter Notebook
 * Next Meeting
 
 ## Slides
