@@ -9,13 +9,13 @@ Place: Zoom
 * Introduction from "new" members
 * NEURON News / Announcements
 * ...
-* 7.8.2 & 8.0a release
-* NEURON CI 
-* Summary of Important Issues
 * Bill: intro to model "credibility"; any interest in supporthing this?
 * Bill: intro to [[biosimulator list](https://biosimulators.org/simulators)]
 * Salva: New A1 and S1 large-scale cortical models
 * Salva: New NetPyNE tutorial using Jupyter Notebook
+* NEURON CI 
+* 7.8.2 & 8.0a releases
+* Summary of Important Issues
 * Next Meeting
 
 ## Slides
