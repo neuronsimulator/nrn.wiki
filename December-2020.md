@@ -15,7 +15,9 @@ Place: Zoom
 * Salva: New NetPyNE tutorial using Jupyter Notebook
 * NEURON CI
 * CoreNEURON CI
-* 7.8.2 & 8.0a releases
+* 7.8.2 & 8.0a release
+* NEURONSimulator.org : legal non-profit existence with DUNS number needed to apply for Apple Developer Program Membership Fee Waiver.
+Signing and notarization avoids user perplexity when installing mac package. Other advantages as well such as able to accept contributions for web hosting, continuous integration fees.
 * Summary of Important Issues
 * Next Meeting
 
