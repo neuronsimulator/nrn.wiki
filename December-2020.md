@@ -13,7 +13,8 @@ Place: Zoom
 * Bill: intro to [[biosimulator list](https://biosimulators.org/simulators)]
 * Salva: New A1 and S1 large-scale cortical models
 * Salva: New NetPyNE tutorial using Jupyter Notebook
-* NEURON CI 
+* NEURON CI
+* CoreNEURON CI
 * 7.8.2 & 8.0a releases
 * Summary of Important Issues
 * Next Meeting
