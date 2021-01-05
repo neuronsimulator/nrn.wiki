@@ -1,4 +1,4 @@
-Time: 22.01.2020, 16:00 CEST; 10:00 EDT 
+Time: 15.01.2020, 16:00 CEST; 10:00 EDT 
 
 Place: Zoom
 
