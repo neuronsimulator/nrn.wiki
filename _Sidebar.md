@@ -1,13 +1,21 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * NEURON developer meetings
-  * [March 2020](https://github.com/neuronsimulator/nrn/wiki/March-2020)
-  * [April 2020](https://github.com/neuronsimulator/nrn/wiki/April-2020)
-  * [May 2020](https://github.com/neuronsimulator/nrn/wiki/May-2020)
-  * [June 2020](https://github.com/neuronsimulator/nrn/wiki/June-2020)
-  * [July 2020](https://github.com/neuronsimulator/nrn/wiki/July-2020)
-  * [August 2020](https://github.com/neuronsimulator/nrn/wiki/August-2020)
-  * [September 2020](https://github.com/neuronsimulator/nrn/wiki/September-2020)
-  * [October 2020](https://github.com/neuronsimulator/nrn/wiki/October-2020)
-  * [November 2020](https://github.com/neuronsimulator/nrn/wiki/November-2020)
-  * [December 2020](https://github.com/neuronsimulator/nrn/wiki/December-2020)
+  * [January 2021](https://github.com/neuronsimulator/nrn/wiki/January-2021)
+
+  * <details>
+    <summary>2020</summary>
+
+    * [March 2020](https://github.com/neuronsimulator/nrn/wiki/March-2020)
+    * [April 2020](https://github.com/neuronsimulator/nrn/wiki/April-2020)
+    * [May 2020](https://github.com/neuronsimulator/nrn/wiki/May-2020)
+    * [June 2020](https://github.com/neuronsimulator/nrn/wiki/June-2020)
+    * [July 2020](https://github.com/neuronsimulator/nrn/wiki/July-2020)
+    * [August 2020](https://github.com/neuronsimulator/nrn/wiki/August-2020)
+    * [September 2020](https://github.com/neuronsimulator/nrn/wiki/September-2020)
+    * [October 2020](https://github.com/neuronsimulator/nrn/wiki/October-2020)
+    * [November 2020](https://github.com/neuronsimulator/nrn/wiki/November-2020)
+    * [December 2020](https://github.com/neuronsimulator/nrn/wiki/December-2020)
+
+   </details>
+
 * [NEURON Cmake options](https://github.com/neuronsimulator/nrn/wiki/NEURON-Cmake-options)
