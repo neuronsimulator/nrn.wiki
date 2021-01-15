@@ -8,7 +8,14 @@ Place: Zoom
 
 * Introduction from "new" members
 * NEURON News / Announcements
-* ...
+* NEURON Release Update (8.0a)
+* CoreNEURON and NetPyNE integration
+* NEURON and NMODL float constants precision
+* HPC Package Managers Update
+* NEURON Build CI
+* Meeting about RNG support in NMODL
+* NEURON Documentation Structure : Suggestion?
+* Feedback from NEURON Community
 * Summary of Important Issues
 * Next Meeting
 
