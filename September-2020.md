@@ -18,7 +18,7 @@ Place: Zoom
 
 ## Slides
 
-https://docs.google.com/presentation/d/1YjBrA5CPz979Eoj4y6U_hiVlVkt-JIC0tECviKN9Bu8/edit?usp=sharing
+https://docs.google.com/presentation/d/12sfu6UrrlR8MIC-Z-MFlVPMCHgATJ9YgPV7Lljpu7MM
 
 ## Attendees
 * Omar Awile
