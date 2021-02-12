@@ -9,6 +9,7 @@ Place: Zoom
 * Introduction from "new" members
 * NEURON News / Announcements
 * NEURON Release Update (8.0a)
+  * What is to be included with NEURON? e.g. nmodl library?
 * CoreNEURON and NetPyNE integration
 * NEURON and NMODL float constants precision
 * HPC Package Managers Update
