@@ -10,6 +10,7 @@ Place: Zoom
 * NEURON News / Announcements
 * NEURON Release Update (8.0a)
   * What is to be included with NEURON? e.g. nmodl library?
+* ReadTheDocs
 * Summary of Important Issues
 * Next Meeting
 
