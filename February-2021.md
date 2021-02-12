@@ -1,0 +1,22 @@
+Time: 19.02.2021, 16:00 CEST; 10:00 EDT 
+
+Place: Zoom
+
+**NOTE**:  Please contact one of the [NEURON dev members](https://github.com/orgs/neuronsimulator/people) for the link if you are interested to join.
+
+## Agenda
+
+* Introduction from "new" members
+* NEURON News / Announcements
+* NEURON Release Update (8.0a)
+  * What is to be included with NEURON? e.g. nmodl library?
+* Summary of Important Issues
+* Next Meeting
+
+## Slides
+
+## Attendees
+
+## Meeting Minutes
+
+## Next meeting TBD
