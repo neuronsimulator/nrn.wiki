@@ -24,4 +24,5 @@ https://docs.google.com/presentation/d/12kdJoflYedlMx9by1YErNyoLwDIdLqh1WGYZJgRD
 
 ## Meeting Minutes
 
-## Next meeting TBD
+## Next meeting
+19.03.2021, 16:00 CEST; 10:00 EDT 
