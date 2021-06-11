@@ -8,9 +8,14 @@ Place: Zoom
 
 * Introduction from "new" members
 * NEURON News / Announcements
-* ...
-* Summary of Important Issues
+* Patch -- drop-in Pythonic interface to NEURON
+* Glia -- NEURON asset manager
+* Arborize -- High-level cell models
+* Neuroscience Gateway: software development and dissemination
+* 8.0.0 Release - getting there
+* Discussion of key Issues
 * Next Meeting
+
 
 ## Slides
 https://docs.google.com/presentation/d/18Ir7tBfY7auWxF2ujSwfyv7faGIUe89TkPXezqeaR9g
