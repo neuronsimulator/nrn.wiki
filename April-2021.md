@@ -8,9 +8,14 @@ Place: Zoom
 
 * Introduction from "new" members
 * NEURON News / Announcements
-* ...
-* Summary of Important Issues
+* Python written Python interface
+* “Mini-hackathon”
+* Release 8.0.0 - remaining items
+* Python2 Wheels
+* Portable build commands
+* Summary of important issues
 * Next Meeting
+
 
 ## Slides
 https://docs.google.com/presentation/d/1xkb7g0h_B-TifyvzL8dnUj8fV8r6MfLOwb6gCwfRVqE
