@@ -8,14 +8,15 @@ Place: Zoom
 
 * Introduction from "new" members
 * NEURON News / Announcements
-* NEURON Release Update (8.0a)
-  * What is to be included with NEURON? e.g. nmodl library?
-* neurongui2
+* NEURON 8.0a Release
+* Changes Beyond 8.0
+* Neurongui2
 * Neuron Documentation Updates
-* NEURON Code Coverage 
-* ...
+* NEURON Code Coverage
+* Testing Infrastructure Improvements
 * Summary of Important Issues
 * Next Meeting
+
 
 ## Slides
 https://docs.google.com/presentation/d/12kdJoflYedlMx9by1YErNyoLwDIdLqh1WGYZJgRDVMI/
