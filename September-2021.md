@@ -12,8 +12,8 @@ Place: Zoom
 
 * Introduction from "new" members (add name)
 * NEURON News / Announcements (add a bullet point)
-* NEURON 8.1 + Frontiers Kanban
 * ...
+* NEURON Ongoing Work
 * Next Meeting
 
 ## Slides
