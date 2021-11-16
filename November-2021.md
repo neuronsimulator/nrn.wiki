@@ -10,9 +10,9 @@ Place: Zoom
 
 ## Agenda
 
-* Introduction from "new" members (add name)
+* Introduction from "new" members (Siddhartha Mitra)
 * NEURON News / Announcements (add a bullet point)
-* ...
+* Siddhartha shows cloud NEURON frontend
 * NEURON Ongoing Work
 * Next Meeting
 
