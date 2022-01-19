@@ -1,17 +1,24 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * NEURON developer meetings
-  * [December 2021](https://github.com/neuronsimulator/nrn/wiki/December-2021)  
-  * [November 2021](https://github.com/neuronsimulator/nrn/wiki/November-2021)
-  * [October 2021](https://github.com/neuronsimulator/nrn/wiki/October-2021)
-  * [September 2021](https://github.com/neuronsimulator/nrn/wiki/September-2021)
-  * [August 2021](https://github.com/neuronsimulator/nrn/wiki/August-2021)
-  * [July 2021](https://github.com/neuronsimulator/nrn/wiki/July-2021)
-  * [June 2021](https://github.com/neuronsimulator/nrn/wiki/June-2021)
-  * [May 2021](https://github.com/neuronsimulator/nrn/wiki/May-2021)
-  * [April 2021](https://github.com/neuronsimulator/nrn/wiki/April-2021)
-  * [March 2021](https://github.com/neuronsimulator/nrn/wiki/March-2021)
-  * [February 2021](https://github.com/neuronsimulator/nrn/wiki/February-2021)
-  * [January 2021](https://github.com/neuronsimulator/nrn/wiki/January-2021)
+  * [January 2022](https://github.com/neuronsimulator/nrn/wiki/January-2022)  
+  
+  * <details>
+    <summary>2021</summary>
+
+    * [December 2021](https://github.com/neuronsimulator/nrn/wiki/December-2021)  
+    * [November 2021](https://github.com/neuronsimulator/nrn/wiki/November-2021)
+    * [October 2021](https://github.com/neuronsimulator/nrn/wiki/October-2021)
+    * [September 2021](https://github.com/neuronsimulator/nrn/wiki/September-2021)
+    * [August 2021](https://github.com/neuronsimulator/nrn/wiki/August-2021)
+    * [July 2021](https://github.com/neuronsimulator/nrn/wiki/July-2021)
+    * [June 2021](https://github.com/neuronsimulator/nrn/wiki/June-2021)
+    * [May 2021](https://github.com/neuronsimulator/nrn/wiki/May-2021)
+    * [April 2021](https://github.com/neuronsimulator/nrn/wiki/April-2021)
+    * [March 2021](https://github.com/neuronsimulator/nrn/wiki/March-2021)
+    * [February 2021](https://github.com/neuronsimulator/nrn/wiki/February-2021)
+    * [January 2021](https://github.com/neuronsimulator/nrn/wiki/January-2021)
+
+    </details>
 
   * <details>
     <summary>2020</summary>
