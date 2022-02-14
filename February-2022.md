@@ -18,7 +18,7 @@ Place: Zoom
 * Next Meeting
 
 ## Slides
-https://docs.google.com/presentation/d/19k5O9DjTTGffdq4nQEEzGZtYdL_0sZTFMARje7UUVPI
+https://docs.google.com/presentation/d/1j3CbHC7L0eHFRdVzAYvXkJ7GE2uRWWbQstRRbtjKLJA
 
 ## Attendees
 
