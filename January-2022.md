@@ -12,7 +12,8 @@ Place: Zoom
 
 * Introduction from "new" members (add a bullet point in the slides)
 * NEURON News / Announcements (add a bullet point in the slides)
-* ...
+* Hacking Sphinx for NEURON HOC documentation
+* NEURON 8.0.1
 * NEURON Ongoing Work
 * Next Meeting
 
