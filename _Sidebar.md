@@ -1,5 +1,6 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * NEURON developer meetings
+  * [February 2022](https://github.com/neuronsimulator/nrn/wiki/February-2022)  
   * [January 2022](https://github.com/neuronsimulator/nrn/wiki/January-2022)  
   
   * <details>
