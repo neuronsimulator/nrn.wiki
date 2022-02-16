@@ -13,6 +13,7 @@ Place: Zoom
 * Introduction from "new" members (add a bullet point in the slides)
 * NEURON News / Announcements (add a bullet point in the slides)
 * NEURON 8.0.1 .. 8.0.2
+* NEURON paper
 * ...
 * NEURON Ongoing Work
 * Next Meeting
