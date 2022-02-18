@@ -26,4 +26,4 @@ https://docs.google.com/presentation/d/1j3CbHC7L0eHFRdVzAYvXkJ7GE2uRWWbQstRRbtjK
 ## Meeting Minutes
 
 ## Next meeting
-18.03.2022, 16:00 CEST; 09:00 EDT 
+18.03.2022, 16:00 CEST; 11:00 EDT 
