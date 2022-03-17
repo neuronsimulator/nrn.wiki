@@ -15,6 +15,7 @@ Place: Zoom
 * NEURON 8.1 Alpha
 * NEURON paper
 * ModelDB CI
+* Documentation?
 * ... 
 * NEURON Ongoing Work
 * Next Meeting
