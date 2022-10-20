@@ -12,6 +12,7 @@ Place: Zoom
 
 * Introduction from "new" members (add a bullet point in the slides)
 * NEURON News / Announcements (add a bullet point in the slides)
+* Defining a C interface
 * ...
 * Next Meeting
 
