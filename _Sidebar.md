@@ -1,18 +1,24 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * NEURON developer meetings
-  * [December 2022](https://github.com/neuronsimulator/nrn/wiki/December-2022) 
-  * [November 2022](https://github.com/neuronsimulator/nrn/wiki/November-2022) 
-  * [October 2022](https://github.com/neuronsimulator/nrn/wiki/October-2022) 
-  * [September 2022](https://github.com/neuronsimulator/nrn/wiki/September-2022) 
-  * [August 2022](https://github.com/neuronsimulator/nrn/wiki/August-2022) 
-  * [July 2022](https://github.com/neuronsimulator/nrn/wiki/July-2022) 
-  * [June 2022](https://github.com/neuronsimulator/nrn/wiki/June-2022) 
-  * [May 2022](https://github.com/neuronsimulator/nrn/wiki/May-2022) 
-  * [April 2022](https://github.com/neuronsimulator/nrn/wiki/April-2022) 
-  * [March 2022](https://github.com/neuronsimulator/nrn/wiki/March-2022) 
-  * [February 2022](https://github.com/neuronsimulator/nrn/wiki/February-2022)  
-  * [January 2022](https://github.com/neuronsimulator/nrn/wiki/January-2022)  
+
+  * <details>
+    <summary>2022</summary>
+
+    * [December 2022](https://github.com/neuronsimulator/nrn/wiki/December-2022) 
+    * [November 2022](https://github.com/neuronsimulator/nrn/wiki/November-2022) 
+    * [October 2022](https://github.com/neuronsimulator/nrn/wiki/October-2022) 
+    * [September 2022](https://github.com/neuronsimulator/nrn/wiki/September-2022) 
+    * [August 2022](https://github.com/neuronsimulator/nrn/wiki/August-2022) 
+    * [July 2022](https://github.com/neuronsimulator/nrn/wiki/July-2022) 
+    * [June 2022](https://github.com/neuronsimulator/nrn/wiki/June-2022) 
+    * [May 2022](https://github.com/neuronsimulator/nrn/wiki/May-2022) 
+    * [April 2022](https://github.com/neuronsimulator/nrn/wiki/April-2022) 
+    * [March 2022](https://github.com/neuronsimulator/nrn/wiki/March-2022) 
+    * [February 2022](https://github.com/neuronsimulator/nrn/wiki/February-2022)  
+    * [January 2022](https://github.com/neuronsimulator/nrn/wiki/January-2022)  
   
+    </details>
+
   * <details>
     <summary>2021</summary>
 
