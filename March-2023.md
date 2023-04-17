@@ -1,4 +1,4 @@
-March 17th 2022, 16:00 CEST; 10:00 EDT 
+March 17th 2023, 16:00 CEST; 10:00 EDT 
 
 Place: Zoom
 
@@ -22,4 +22,4 @@ https://docs.google.com/presentation/d/1d5__11JpEAuMaFocjib5gaLvYyxyXoU1jDJ-Pen3
 ## Meeting Minutes
 
 ## Next meeting
-19.05.2023, 16:00 CET; 11:00 EDT 
+21.04.2023, 16:00 CEST; 10:00 EDT 
