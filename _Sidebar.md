@@ -57,5 +57,3 @@
     * [December 2020](https://github.com/neuronsimulator/nrn/wiki/December-2020)
 
    </details>
-
-* [NEURON Cmake options](https://github.com/neuronsimulator/nrn/wiki/NEURON-Cmake-options)
