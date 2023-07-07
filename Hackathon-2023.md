@@ -8,5 +8,5 @@ Sept 25-28 (or 26-29 to be determined) 2023 Hackathon at Yale.
  *  nrn.readthedocs.io
  *  Git and github
  *  wheel building, pypi, neuron-nightly
- *  native windows setup.exe
+ *  native windows setup.exe + dropping MinGW in favor of WSL
  *  nrn-modeldb-ci
