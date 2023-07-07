@@ -1,0 +1,1 @@
+Sept 25-28 (or 26-29 to be determined) 2023 Hackathon at Yale.
