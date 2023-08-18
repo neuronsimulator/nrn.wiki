@@ -1,4 +1,4 @@
-July 19th, 2023, 16:00 CEST; 10:00 EDT
+August 23rd, 2023, 16:00 CEST; 10:00 EDT
 
 Place: Zoom
 
