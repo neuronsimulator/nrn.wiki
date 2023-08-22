@@ -23,3 +23,8 @@ See:
     * how to run one (or a few, see all output, run directly)
  * format
  * source code viewing
+
+
+### Alex + Olli's Proposal for Yale Hackathon 2023
+
+Things that matter and should be priorities in following order :) 
