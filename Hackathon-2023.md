@@ -27,4 +27,4 @@ See:
 
 ## Alex + Olli's Proposal for Yale Hackathon 2023
 
-Things that matter and should be priorities in following order :) 
+Things that matter and should be priorities in the following order :) 
