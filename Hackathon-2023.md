@@ -25,6 +25,4 @@ See:
  * source code viewing
 
 
-## Alex + Olli's Proposal for Yale Hackathon 2023
-
-Things that matter and should be priorities in the following order :) 
+## Alex + Olli's favorite topics for Yale Hackathon 2023
