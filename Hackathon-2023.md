@@ -23,6 +23,7 @@ See:
     * how to run one (or a few, see all output, run directly)
  * format
  * source code viewing
+* *Lightning talks Idea from Michael - 5-10 mins How To*
 
 
 ## Alex + Olli's favorite topics for Yale Hackathon 2023
