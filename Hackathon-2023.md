@@ -5,6 +5,14 @@ See:
   * NEURON Roadmap  https://github.com/orgs/neuronsimulator/projects/4
   * last year's hackathon page  https://github.com/orgs/neuronsimulator/projects/4
 
+ Technical topics (ideas):
+ * NMODL code generation for NEURON
+ * Continuation of pythonic API for NEURON ?
+ * Code cleanup: dead-code removal, one way to do one thing?
+ * extending work in Olli's data structures
+   * add that page from the documentation, the one that Olli mentioned
+ * Getting rid of mingw pre-work: Try out linux subsystem and see feasibility of just using that (together with windows users)
+
  Tutorial topics (possibilities):
  * Refactor src/gnu (https://github.com/neuronsimulator/nrn/issues/1330)
  * Modern C++ idioms used in NEURON
@@ -25,5 +33,7 @@ See:
  * source code viewing
 * *Lightning talks Idea from Michael - 5-10 mins How To*
 
+Things to look at before Hackathon:
+* NMODL sympy and Eigen
 
 ## Alex + Olli's favorite topics for Yale Hackathon 2023
