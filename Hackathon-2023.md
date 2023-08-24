@@ -9,6 +9,7 @@ See:
  * NMODL code generation for NEURON
  * Continuation of pythonic API for NEURON ?
  * Code cleanup: dead-code removal, one way to do one thing?
+   * [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
  * extending work in Olli's data structures
    * add that page from the documentation, the one that Olli mentioned
  * Getting rid of mingw pre-work: Try out linux subsystem and see feasibility of just using that (together with windows users)
