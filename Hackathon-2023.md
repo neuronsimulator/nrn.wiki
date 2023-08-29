@@ -21,7 +21,7 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 
 During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see https://github.com/orgs/neuronsimulator/projects/3/views/1?pane=issue&itemId=5659828) started working on improvements for NEURONs Python API. Python has become over the last couple years the preferred interface for driving NEURON models and simulations for many users. While the HOC interpreter will probably have to remain the underlying engine for NEURON, we think that the Python interface should become a first-class citizen and the main programmable interface for NEURON. This item is about building on top of the work that has already been done, extending it and ideally get to a point where we can merge some of the improvements that were started last time.
 
-Some of the issues are documented here:
+Some of the issues that are potentially related are documented here:
 * https://github.com/neuronsimulator/nrn/issues/1129
 
 The work already done can be found here:
@@ -30,8 +30,16 @@ The work already done can be found here:
 A useful documentation task that is related can be found here:
 * https://github.com/neuronsimulator/nrn/issues/2281
 
-### Code cleanup: dead-code removal, one way to do one thing?
-   * [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
+### Code cleanup: dead-code removal, one way to do one thing
+
+NEURON has accrued a lot of legacy and dead code. Over the last couple years various developers have put significant work into code cleanup but there is still a lot to go through. Specifically:
+
+* Get rid of code with incompatible licenses
+* Remove code paths that are never used and are essentially dead
+* Remove disabled code that we know will not be used again or that will be completely replaced in the future (we can always revisit it via the git history)
+* Remove branches that we won't be working on anymore, that is abandoned work
+
+* [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
 
 ### extending work in Olli's data structures
    * add that page from the documentation, the one that Olli mentioned
