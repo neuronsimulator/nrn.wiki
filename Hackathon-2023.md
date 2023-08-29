@@ -15,9 +15,9 @@ This is just a proposal for discussion!
 
 Welcome & Logistics - Michael & Robert
 
-**8:45 AM: Opening Session (30 mins)**
+**8:45 AM: Opening Session (Optional, 30 mins)**
 
-Inviting 2-3 prominent **external** NEURON users/labs to share their NEURON use cases and provide feedback on challenges and wishlists for NEURON's future development. The presentations will have a predefined structure to address specific questions of interest.
+Inviting 2-3 prominent **external** NEURON users/labs to share their NEURON use cases and provide feedback on challenges and wishlists for NEURON's future development. The presentations could have a predefined structure to address specific questions of our interest.
 
 - Talk 1: NEURON Usage @ Allen, Feedback, and Wishlist
 - Talk 2: NEURON Usage @ ..., Feedback, and Wishlist
