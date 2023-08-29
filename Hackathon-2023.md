@@ -143,6 +143,27 @@ Maintaining the code and build process for mingw is a pain. While having a compl
 The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
 
 
+### Improving CoreNEURON's file mode: Replace per-rank files with a single file
+
+**Background:** For CoreNEURON execution with the file model transfer, we create up to 4 files for each rank (2 from neuron model, 1 for gap junctions, and 1 for report mapping). This works OK when the number of MPI ranks is small. In large-scale simulations with BBP models, we have seen millions of files: 800 nodes x 40 ranks per node x 32 model building steps x 3 files per rank  = 3,072,000 files! This severely impacts I/O performance on compute clusters.
+
+**Hackathon Goal:**
+
+As part of this task, during the hackathon, we would like to:
+
+- [ ] Change the current implementation (generating 2 to 4 files per rank) to either generate a single file for all ranks or a single file per compute node.
+
+
+**Preparatory Tasks:**
+
+- [ ] Check the current implementation of the [nrncore_write.cpp in NEURON](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp)
+- [ ] Modify the current implementation to calculate the model size precisely
+	- 	See variable [part1().rankbytes here](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp#L164)
+	-  But, I believe the currently calculated model size is not be complete because 1) we also write some elements in ASCII 2) when we write int/float vector, we also write some extra IDs for error checking
+
+- [ ] So, before the workshop, have a prototype ready to calculate the model size and offset calculation (e.g. can we update `part2()` function so that it can only calculate the size of the model without actually writing?)
+
+
 ## Tutorial topics 
 
 Possible *Lightning talks - 5-10 mins How To*:
