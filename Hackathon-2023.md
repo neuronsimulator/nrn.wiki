@@ -154,7 +154,7 @@ For CoreNEURON execution with the file model transfer, up to 4 files are created
 The objective for this task during the hackathon is as follows:
 
 - [ ] Revise the current approach of generating 2 to 4 files per rank.
-- [ ] Propose an alternative method: either generate a single file for all ranks or adopt a single file per compute node.
+- [ ] Implement an alternative method: either generate a single file for all ranks or adopt a single file per compute node.
 
 Note: We are concentrating on straightforward enhancements – not introducing MPI I/O or any other complex implementations. Instead, we'll work with the existing setup while adopting a single-file approach (or minimizing the file count) to write the model data at pre-calculated offsets. This won't directly increase the number of write I/O operations, it will address the challenge of metadata operations and the excessive number of files.
 
