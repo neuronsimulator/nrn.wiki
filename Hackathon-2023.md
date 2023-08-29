@@ -143,26 +143,28 @@ Maintaining the code and build process for mingw is a pain. While having a compl
 The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
 
 
-### Improving CoreNEURON's file mode: Replace per-rank files with a single file
+### Improving CoreNEURON's File Mode: Replace per-rank files with a single file
 
-**Background:** For CoreNEURON execution with the file model transfer, we create up to 4 files for each rank (2 from neuron model, 1 for gap junctions, and 1 for report mapping). This works OK when the number of MPI ranks is small. In large-scale simulations with BBP models, we have seen millions of files: 800 nodes x 40 ranks per node x 32 model building steps x 3 files per rank  = 3,072,000 files! This severely impacts I/O performance on compute clusters.
+**Background:** 
+
+For CoreNEURON execution with the file model transfer, up to 4 files are created for each rank. This includes 2 files from the neuron model, 1 for gap junctions, and 1 for report mapping. While this setup is suitable for a small number of MPI ranks, large-scale simulations with BBP models have highlighted an issue. In such cases, the simulation generates a substantial number of files: 800 nodes x 40 ranks per node x 32 model building steps x 3 files per rank, leading to a total of 3,072,000 files. This significantly impacts I/O performance on compute clusters.
 
 **Hackathon Goal:**
 
-As part of this task, during the hackathon, we would like to:
+The objective for this task during the hackathon is as follows:
 
-- [ ] Change the current implementation (generating 2 to 4 files per rank) to either generate a single file for all ranks or a single file per compute node.
-
+- [ ] Revise the current approach of generating 2 to 4 files per rank.
+- [ ] Propose an alternative method: either generate a single file for all ranks or adopt a single file per compute node.
 
 **Preparatory Tasks:**
 
-- [ ] Check the current implementation of the [nrncore_write.cpp in NEURON](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp)
-- [ ] Modify the current implementation to calculate the model size precisely
-	- 	See variable [part1().rankbytes here](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp#L164)
-	-  But, I believe the currently calculated model size is not be complete because 1) we also write some elements in ASCII 2) when we write int/float vector, we also write some extra IDs for error checking
+- [ ] Review the existing implementation of [nrncore_write.cpp in NEURON](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp).
+- [ ] Enhance the current implementation to accurately calculate the model size:
+	- Refer to the [part1().rankbytes variable](https://github.com/neuronsimulator/nrn/blob/5c8c790e90241feb0dabcfa0ef43bac6a7537cd6/src/nrniv/nrncore_write.cpp#L164).
+	- Note potential discrepancies in the current model size calculation due to additional factors: 1) writing specific elements in ASCII format and 2) inclusion of extra IDs for error validation when writing int/float vectors.
+- [ ] Prior to the workshop, develop a prototype for calculating the model size and offset. Explore the possibility of updating the `part2()` function to calculate the model size without performing the actual writing.
 
-- [ ] So, before the workshop, have a prototype ready to calculate the model size and offset calculation (e.g. can we update `part2()` function so that it can only calculate the size of the model without actually writing?)
-
+These details are based on ongoing discussions with @sergiorg-hpc and his ongoing work.
 
 ## Tutorial topics 
 
