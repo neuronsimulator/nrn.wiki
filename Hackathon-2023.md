@@ -1,9 +1,13 @@
-Sept 25-28, 2023 Hackathon at Yale.
-8:30 AM - 5:00 PM NEURON Simulator Hackathon - Michael Hines (Web Confirmed) SHM Steiner Room - SHML 210
+## NEURON Simulator Hackathon (3rd Edition)
+
+**Schedule:** Sept 25-28, 2023 (Monday - Thursday), 8:30 AM to 5:00 PM
+
+**Venue:** Steiner Room, SHM L-210 333 Cedar St, New Haven, CT
+
 
 See: 
   * NEURON Roadmap  https://github.com/orgs/neuronsimulator/projects/4
-  * last year's hackathon page  https://github.com/orgs/neuronsimulator/projects/4
+  * Last year's hackathon page  https://github.com/orgs/neuronsimulator/projects/4
 
 ## Technical topics (ideas):
 
