@@ -1,13 +1,109 @@
-## NEURON Simulator Hackathon (3rd Edition)
+# NEURON Simulator Hackathon (3rd Edition)
 
-**Schedule:** Sept 25-28, 2023 (Monday - Thursday), 8:30 AM to 5:00 PM
+**Schedule:** September 25-28, 2023 (Monday - Thursday), 8:30 AM to 5:00 PM
 
-**Venue:** Yale University: Steiner Room, SHM L-210 333 Cedar St, New Haven, CT 
+**Venue:** Yale School of Medicine: Steiner Room, SHM L-210, 333 Cedar St, New Haven, CT
 
 
-See: 
-  * NEURON Roadmap  https://github.com/orgs/neuronsimulator/projects/4
-  * Last year's hackathon page  https://github.com/orgs/neuronsimulator/projects/4
+# Program (Just a proposal for discussion!)
+
+## Monday
+
+**8:30 AM: Welcome (15 mins)**
+
+Welcome & Logistics - Michael & Robert
+
+**8:45 AM: Opening Session (30 mins)**
+
+Inviting 2-3 prominent **external** NEURON users/labs to share their NEURON use cases and provide feedback on challenges and wishlists for NEURON's future development. The presentations will have a predefined structure to address specific questions of interest.
+
+- Talk 1: NEURON Usage @ Allen, Feedback, and Wishlist
+- Talk 2: NEURON Usage @ ..., Feedback, and Wishlist
+
+**9:15 AM: Hackathon Goals (15 mins)**
+
+An overview of the proposed technical projects and the objectives for the hackathon. Participants are also welcome to work on other tasks if they haven't proposed a topic.
+
+**9:30 AM - 12:00 PM: Hack (2 hours)**
+
+**12:00 PM - 1:00 PM: Lunch (1 hour)**
+
+**1:00 PM - 4:00 PM: Hack (3 hours)**
+
+**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
+
+**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
+
+A brief summary of each work package, including achievements, challenges faced, and suggestions for smoother progress.
+
+**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
+
+Brief talks and demos to share knowledge about NEURON development.
+
+- Talk 1
+- Talk 2
+
+## Tuesday
+
+**8:30 AM - 12:00 PM: Hack (3.5 hours)**
+
+**12:00 PM - 1:00 PM: Lunch (1 hour)**
+
+**1:00 PM - 4:00 PM: Hack (3 hours)**
+
+**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
+
+**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
+
+**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
+
+- Talk 1
+- Talk 2
+
+## Wednesday
+
+**8:30 AM - 12:00 PM: Hack (3.5 hours)**
+
+**12:00 PM - 1:30 PM: Hackathon Lunch (1.5 hour)**
+
+An extended lunch break, involving all participants of the hackathon.
+
+**1:00 PM - 4:00 PM: Hack (3 hours)**
+
+**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
+
+**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
+
+**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
+
+- Talk 1
+- Talk 2
+
+### Thursday
+
+**8:30 AM - 12:00 PM: Hack (~3 hours)**
+
+**12:00 PM - 1:00 PM: Lunch (1 hour)**
+
+**1:00 PM - 2:00 PM: Hack (1 hour)**
+
+**2:00 PM - 4:00 PM: Presentations (2 hours)**
+
+A short presentation (10-15 mins) covering achievements, current status, and next steps.
+
+**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
+
+**4:15 PM - 4:45 PM: Next Steps / Discussions**
+
+**4:45 PM - 5:00 PM: Closing Remarks**
+
+____________________________________________________________
+
+
+**Links:**
+
+- [NEURON Roadmap](https://github.com/orgs/neuronsimulator/projects/4)
+- [Last year's hackathon page](https://github.com/orgs/neuronsimulator/projects/4)
 
 ## Technical topics (ideas):
 
