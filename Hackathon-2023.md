@@ -5,7 +5,9 @@
 **Venue:** Yale School of Medicine: Steiner Room, SHM L-210, 333 Cedar St, New Haven, CT
 
 
-# Program (Just a proposal for discussion!)
+# Program
+
+This is just a proposal for discussion!
 
 ## Monday
 
@@ -100,11 +102,6 @@ A short presentation (10-15 mins) covering achievements, current status, and nex
 ____________________________________________________________
 
 
-**Links:**
-
-- [NEURON Roadmap](https://github.com/orgs/neuronsimulator/projects/4)
-- [Last year's hackathon page](https://github.com/orgs/neuronsimulator/projects/4)
-
 ## Technical topics (ideas):
 
 We think it is better to settle beforehand on a few topics that we think are worth tackling and well suited for the format of a hackathon rather than create a huge list of topics of which most will be left untouched (we're still brainstorming topics, please feel free to add more). These topics could be worked on alone or ideally in pairs to benefit from being together in one place.
@@ -168,3 +165,8 @@ Possible *Lightning talks - 5-10 mins How To*:
 Things to look at before Hackathon:
 * NMODL sympy and Eigen
 
+
+## Useful Links
+
+- [NEURON Roadmap](https://github.com/orgs/neuronsimulator/projects/4)
+- [Last year's hackathon page](https://github.com/orgs/neuronsimulator/projects/4)
