@@ -23,8 +23,10 @@ During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see htt
 
 Some of the issues are documented here:
 * https://github.com/neuronsimulator/nrn/issues/1129
+
 The work already done can be found here:
 * https://github.com/neuronsimulator/nrn/pull/1858
+
 A useful documentation task that is related can be found here:
 * https://github.com/neuronsimulator/nrn/issues/2281
 
