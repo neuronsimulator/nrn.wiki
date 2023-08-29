@@ -2,7 +2,7 @@
 
 **Schedule:** Sept 25-28, 2023 (Monday - Thursday), 8:30 AM to 5:00 PM
 
-**Venue:** Steiner Room, SHM L-210 333 Cedar St, New Haven, CT
+**Venue:** Yale University: Steiner Room, SHM L-210 333 Cedar St, New Haven, CT 
 
 
 See: 
