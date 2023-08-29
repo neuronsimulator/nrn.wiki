@@ -21,6 +21,13 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 
 During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see https://github.com/orgs/neuronsimulator/projects/3/views/1?pane=issue&itemId=5659828) started working on improvements for NEURONs Python API. Python has become over the last couple years the preferred interface for driving NEURON models and simulations for many users. While the HOC interpreter will probably have to remain the underlying engine for NEURON, we think that the Python interface should become a first-class citizen and the main programmable interface for NEURON. This item is about building on top of the work that has already been done, extending it and ideally get to a point where we can merge some of the improvements that were started last time.
 
+Some of the issues are documented here:
+* https://github.com/neuronsimulator/nrn/issues/1129
+The work already done can be found here:
+* https://github.com/neuronsimulator/nrn/pull/1858
+A useful documentation task that is related can be found here:
+* https://github.com/neuronsimulator/nrn/issues/2281
+
 ### Code cleanup: dead-code removal, one way to do one thing?
    * [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
 
