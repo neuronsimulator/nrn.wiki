@@ -7,7 +7,7 @@
 
 # Program
 
-This is just a proposal for discussion!
+This is just a proposal to initiate the discussion!
 
 ## Monday
 
