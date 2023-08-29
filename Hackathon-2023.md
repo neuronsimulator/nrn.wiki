@@ -14,25 +14,22 @@ See:
    * add that page from the documentation, the one that Olli mentioned
  * Getting rid of mingw pre-work: Try out linux subsystem and see feasibility of just using that (together with windows users)
 
- Tutorial topics (possibilities):
+ Tutorial topics (possibilities) *Lightning talks - 5-10 mins How To*:
  * Refactor src/gnu (https://github.com/neuronsimulator/nrn/issues/1330)
  * Modern C++ idioms used in NEURON
- * Python idioms for tests
  * Continuous integration
     * live debugging
- * nrn.readthedocs.io
- * Git and github
- * wheel building, pypi, neuron-nightly
- * native windows setup.exe + dropping MinGW in favor of WSL
- * nrn-modeldb-ci
- * coverage
-    * extra coverage resulting from a new test.
+ * neuron documentation
+    * nrn.readthedocs.io
+ * neuron building and CI
+    * wheel building, pypi, neuron-nightly
+    * nrn-modeldb-ci
  * testing
     * how to write
     * how to run one (or a few, see all output, run directly)
- * format
- * source code viewing
-* *Lightning talks Idea from Michael - 5-10 mins How To*
+    * Python idioms for tests
+    * extra coverage resulting from a new test.
+
 
 Things to look at before Hackathon:
 * NMODL sympy and Eigen
