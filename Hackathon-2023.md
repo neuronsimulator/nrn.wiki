@@ -11,7 +11,7 @@ See:
 
 ## Technical topics (ideas):
 
-We think it is better to settle beforehand on a few topics that we think are worth tackling and well suited for the format of a hackathon rather than create a huge list of topics of which most will be left untouched (we're still brainstorming topics, please feel free to add more)
+We think it is better to settle beforehand on a few topics that we think are worth tackling and well suited for the format of a hackathon rather than create a huge list of topics of which most will be left untouched (we're still brainstorming topics, please feel free to add more). These topics could be worked on alone or ideally in pairs to benefit from being together in one place.
 
 ### NMODL code generation for NEURON
 
@@ -34,19 +34,21 @@ A useful documentation task that is related can be found here:
 
 NEURON has accrued a lot of legacy and dead code. Over the last couple years various developers have put significant work into code cleanup but there is still a lot to go through. Specifically:
 
-* Get rid of code with incompatible licenses
+* [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
 * Remove code paths that are never used and are essentially dead
 * Remove disabled code that we know will not be used again or that will be completely replaced in the future (we can always revisit it via the git history)
 * Remove branches that we won't be working on anymore, that is abandoned work
 
-* [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
-
 ### extending work in Olli's data structures
-   * add that page from the documentation, the one that Olli mentioned
 
-### Getting rid of mingw pre-work: Try out linux subsystem and see feasibility of just using that (together with windows users)
+A number of possible next steps have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work)
 
-These topics could be worked on alone or ideally in pairs to benefit from being together in one place.
+### Getting rid of mingw 
+
+Maintaining the code and build process for mingw is a pain. While having a completely native windows build for NEURON is possible, we think that the required work is too involved and might not be worth it. Instead, using Windows Subsystem for Linux (WSL) could be a great solution that would allow us to focus our efforts on maintaining our linux (and the mostly compatible mac) code and dropping all code related to mingw.
+
+The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
+
 
 ## Tutorial topics 
 
