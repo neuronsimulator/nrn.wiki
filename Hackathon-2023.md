@@ -142,8 +142,8 @@ Maintaining the code and build process for mingw is a pain. While having a compl
 
 The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
 
-
-### Improving CoreNEURON's File Mode: Replace per-rank files with a single file
+<details open>
+  <summary><h3>Improving CoreNEURON's File Mode: Replace per-rank files with a single file</h3></summary>
 
 **Background:** 
 
@@ -167,6 +167,8 @@ Note: We are concentrating on straightforward enhancements – not introducing M
 - [ ] Prior to the workshop, develop a prototype for calculating the model size and offset. Explore the possibility of updating the `part2()` function to calculate the model size without performing the actual writing.
 
 These details are based on ongoing discussions with @sergiorg-hpc and his ongoing work.
+
+</details>
 
 ## Tutorial topics 
 
