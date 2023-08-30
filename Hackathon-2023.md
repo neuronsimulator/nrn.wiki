@@ -142,7 +142,7 @@ Maintaining the code and build process for mingw is a pain. While having a compl
 
 The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
 
-<details open>
+<details close>
   <summary><h3>Improving CoreNEURON's File Mode: Replace per-rank files with a single file</h3></summary>
 
 **Background:** 
