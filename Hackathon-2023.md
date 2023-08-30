@@ -170,7 +170,7 @@ These details are based on ongoing discussions with @sergiorg-hpc and his ongoin
 
 </details>
 
-<details open>
+<details close>
   <summary><h3>NEURON as Fast as CoreNEURON: CPU Performance Showcase</h3></summary>
 
 **Background:** 
