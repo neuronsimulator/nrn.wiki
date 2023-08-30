@@ -248,6 +248,7 @@ Note that there are two versions of printing kernels in the noccout.c. We should
 ### Other ideas
 
 - [PIN](https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html) tool for neuron to build call graph, discover dead code, etc.
+- Try out [sonarsource](https://www.sonarsource.com/)
 
 ## Tutorial topics 
 
