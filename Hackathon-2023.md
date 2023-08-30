@@ -113,9 +113,15 @@ We think it is better to settle beforehand on a few topics that we think are wor
 
 Currently NMODL code is generated using the old nocmold transpiler. Meanwhile the NMODL Framework has become an extremely versatile and mature modern DSL transpiler for NMODL that we are using successfully for CoreNEURON. We'd like to make it the only transpiler used in the NEURON toolchain, replacing nocmodl. Recently a lot of work has been done to support language features that were left aside initially (cf. [#959](https://github.com/BlueBrain/nmodl/issues/959) and [#958](https://github.com/BlueBrain/nmodl/issues/958). Ultimately we will need to write a new code generator in NMODL (following the model of the CoreNEURON compatible code generator) that will produce code compatible with NEURON. We don't expect that this item can be fully completed and made production ready in the hackathon, but starting this work together, in-person would give us a good initial boost and help solving a lot of the initial questions that will come up.
 
-**Hackathon Goals:**
+**Hackathon Goals / Tasks:**
 
-- [ ] 
+- [ ] Get a good understanding of the existing implementation for CoreNEURON
+- [ ] Review nocmodl to understand what code needs to be generated, but also how can things be cleaned up / improved in the new code generation
+- [ ] Review parts of NEURON that are called from the generated mechanism code - are there easy opportunities to improve and/or simplify the API?
+- [ ] Create the scaffold for a new code generator
+- [ ] Add the necessary CLI interface to make the new code generator run (even if it produces nothing)
+- [ ] Extend unit tests to start testing new code generator
+- [ ] See which parts of the existing code generator could be easily ported, add corresponding tests, port code
 
 **Preparatory Tasks:**
 
