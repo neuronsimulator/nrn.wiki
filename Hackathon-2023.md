@@ -146,14 +146,27 @@ The work already done can be found here:
 A useful documentation task that is related can be found here:
 * https://github.com/neuronsimulator/nrn/issues/2281
 
-### Code cleanup: dead-code removal, one way to do one thing
+<details close>
+  <summary><h3>Code cleanup: dead-code removal, one way to do one thing</h3></summary>
+
+**Background:**
 
 NEURON has accrued a lot of legacy and dead code. Over the last couple years various developers have put significant work into code cleanup but there is still a lot to go through. Specifically:
 
-* [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
-* Remove code paths that are never used and are essentially dead
-* Remove disabled code that we know will not be used again or that will be completely replaced in the future (we can always revisit it via the git history)
-* Remove branches that we won't be working on anymore, that is abandoned work
+**Hackathon Goals/Tasks:**
+
+- [ ] [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
+- [ ] Remove code paths that are never used and are essentially dead
+- [ ] Remove disabled code that we know will not be used again or that will be completely replaced in the future (we can always revisit it via the git history)
+- [ ] Remove branches that we won't be working on anymore, that is abandoned work
+
+**Preperation:**
+
+- [ ] Review branches, last commits, committer, topic, compile table
+- [ ] Review code for `#if 0` and similar guards that disable code and note down findings - to discuss with Michael
+- [ ] Check if the tools [here](https://stackoverflow.com/questions/229069/dead-code-detection-in-legacy-c-c-project) could be of help.
+
+</details>
 
 ### extending work in Olli's data structures
 
@@ -232,6 +245,9 @@ Note that there are two versions of printing kernels in the noccout.c. We should
 
 </details>
 
+### Other ideas
+
+- [PIN](https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html) tool for neuron to build call graph, discover dead code, etc.
 
 ## Tutorial topics 
 
