@@ -170,6 +170,46 @@ These details are based on ongoing discussions with @sergiorg-hpc and his ongoin
 
 </details>
 
+<details close>
+  <summary><h3>NEURON as Fast as CoreNEURON: CPU Performance Showcase</h3></summary>
+
+**Background:** 
+
+In terms of execution speed, CoreNEURON holds a 2-4x CPU speed advantage over NEURON due to: 1) SoA memory layout for mechanism/model data, and 2) Auto-vectorization with proper compiler hints. Recent work by Olli Lupton introduced SoA memory layout to NEURON, showing up to 2x improvements. The remaining CPU performance gap likely results from a lack of auto-vectorization.
+
+**Hackathon Goal:**
+
+During the hackathon, we aim to:
+
+- [ ] Verify if the CPU performance gap is due to lack of auto-vectorization.
+- [ ] Introduce `#pragma ivdep` or `#pragma omp simd` to check if compiler auto-vectorizes kernels, potentially matching CoreNEURON's CPU performance.
+- [ ] If performance gap exists, investigate the cause.
+
+**Note that we prefer simple experiments within a day or two**. Just to give an idea, I can think of:
+
+* Begin with a ringtest, our standard benchmark (and channel-benchmark later if needed).
+* Insert `#pragma ...` in `nrn_state()` and `nrn_cur()` kernels in `hh.cpp`.
+* And then:
+  * (Re-)compile the test
+  * Review vectorization report from the (Intel) compiler
+  * Compare NEURON vs CoreNEURON performance
+
+The main motivation for this task is to validate our assumption that NEURON, with recent SoA data structure changes and improved NMODL code generation, can achieve performance similar to CoreNEURON. Note that we had auto-vectorization with MOD2C-generated kernels and that needed minimal changes (of few lines). Thus, we believe NEURON with a generated kernel can attain comparable performance.
+
+**Preparatory Tasks:**
+
+- [ ] Check how we use Ring test and channel-benchmark for benchmarking of NEURON vs CoreNEURON.
+- [ ] Build NEURON+CoreNEURON with Caliper instrumentation and Intel compiler. Understand the generated reports and how we cross-check the speedup of MOD file kernels
+- [ ] As a reference, check how we were [printing pragmas on the MOD2C side](https://github.com/BlueBrain/mod2c/blob/3da5bd4f59717b8df32e19024afaf54e0cf78b72/src/mod2c_core/noccout.c#L744).
+- [ ] Check how to introduce pragmas in nocmodl:
+	- in [nrn_state() here](https://github.com/neuronsimulator/nrn/blob/2fc6140f083bb6fcdb52403f2aa7e901b2edbb03/src/nmodl/noccout.cpp#L699)
+	- in [nrn_cur() here](https://github.com/neuronsimulator/nrn/blob/2fc6140f083bb6fcdb52403f2aa7e901b2edbb03/src/nmodl/noccout.cpp#L585) 	
+
+Note that there are two versions of printing kernels in the noccout.c. We should look at the code in `c_out_vectorize()` and not `c_out()`.
+
+</details>
+
+
 ## Tutorial topics 
 
 Possible *Lightning talks - 5-10 mins How To*:
