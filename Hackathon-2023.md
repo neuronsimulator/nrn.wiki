@@ -51,16 +51,13 @@ Brief talks and demos to share knowledge about NEURON development.
 
 **12:00 PM - 1:00 PM: Lunch (1 hour)**
 
-**1:00 PM - 4:00 PM: Hack (3 hours)**
+**1:00 PM - 3:45 PM: Hack (2:45 hours)**
 
-**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
+**3:45 PM - 4:00 PM: Coffee Break (15 mins)**
 
-**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
+**4:00 PM - 4:45 PM: Hack (45 min)**
 
-**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
-
-- Talk 1
-- Talk 2
+**4:45 PM - 5:00 PM: Daily Recap (15 mins)**
 
 ## Wednesday
 
