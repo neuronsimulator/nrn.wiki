@@ -102,7 +102,7 @@ A short presentation (10-15 mins) covering achievements, current status, and nex
 ____________________________________________________________
 
 
-## Technical topics (ideas):
+## Technical topics:
 
 We think it is better to settle beforehand on a few topics that we think are worth tackling and well suited for the format of a hackathon rather than create a huge list of topics of which most will be left untouched (we're still brainstorming topics, please feel free to add more). These topics could be worked on alone or ideally in pairs to benefit from being together in one place.
 
@@ -133,7 +133,10 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 
 </details>
 
-### Continuation of pythonic API for NEURON
+<details close>
+  <summary><h3>Continuation of pythonic API for NEURON</h3></summary>
+
+**Background:**
 
 During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see https://github.com/orgs/neuronsimulator/projects/3/views/1?pane=issue&itemId=5659828) started working on improvements for NEURONs Python API. Python has become over the last couple years the preferred interface for driving NEURON models and simulations for many users. While the HOC interpreter will probably have to remain the underlying engine for NEURON, we think that the Python interface should become a first-class citizen and the main programmable interface for NEURON. This item is about building on top of the work that has already been done, extending it and ideally get to a point where we can merge some of the improvements that were started last time.
 
@@ -145,6 +148,8 @@ The work already done can be found here:
 
 A useful documentation task that is related can be found here:
 * https://github.com/neuronsimulator/nrn/issues/2281
+</details>
+
 
 <details close>
   <summary><h3>Code cleanup: dead-code removal, one way to do one thing</h3></summary>
@@ -245,7 +250,35 @@ Note that there are two versions of printing kernels in the noccout.c. We should
 
 </details>
 
-### Other ideas
+
+## Other project ideas
+
+Here are some other project ideas that came up that we think one could look into. Some are potentially way too big for the scope of the hackathon, but one could make a start and see, others are smaller, more experimental things to play with. 
+
+<details close>
+  <summary><h3>Modern Python bindings for NEURON</h3></summary>
+
+**Background:**
+
+Neuron does bindings by using the Python C API directly. While it offers full control and works for C sources, that is a tedious error-prone process especially due to the problem of properly managing reference counts. With the transition of Neuron to C++ we can use C++ Python APIs that some projects offer. Namely, as part of its components nanobind implements [“wrapper” classes](https://nanobind.readthedocs.io/en/latest/api_core.html#wrapper-classes), which we can use. This would avoid bugs like those affecting [Meaningful Python types #1858](https://github.com/neuronsimulator/nrn/pull/1858). In the context of the hackathon we could do a proof of concept
+
+The nanobind bindings should work as long as the nrn code to be wrapped is compiled as c++. We could do this task very progressively, i.e. transition a function to use the wrapper classes should not require any changes in the rest of the code.
+
+This will be a big task, maybe not as big as changing the data structures, but still.
+
+**Tasks during the hackathon:**
+
+- Setup the new library
+- transition the implementation of a single/couple functions as proof of concept
+   Hopefully from that point on any developer could follow the same path and on the long run we move most of it, plus new development should adopt the new way
+
+**Things to consider:**
+- Check what problems we are solving and if the same is shared by other devs (Robert/Michael)
+- How complex is this task, and can we realistically get it done in a few weeks or maybe 1-2 months max?
+- The current bindings might be considered "old," but they're mostly stable and only need minor changes rarely?
+
+
+</details>
 
 - [PIN](https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html) tool for neuron to build call graph, discover dead code, etc.
 - Try out [sonarsource](https://www.sonarsource.com/)
