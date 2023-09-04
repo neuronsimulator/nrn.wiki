@@ -170,7 +170,7 @@ NEURON has accrued a lot of legacy and dead code. Over the last couple years var
 
 </details>
 
-### extending work in Olli's data structures
+### Extending work in Olli's data structures
 
 A number of possible next steps have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work)
 
