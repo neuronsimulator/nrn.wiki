@@ -131,7 +131,7 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 </details>
 
 <details close>
-  <summary><h3>Continuation of pythonic API for NEURON</h3></summary>
+  <summary><h3>Finalisation of pythonic API for NEURON</h3></summary>
 
 **Background:**
 
@@ -153,14 +153,14 @@ A useful documentation task that is related can be found here:
 
 **Background:**
 
-NEURON has accrued a lot of legacy and dead code. Over the last couple years various developers have put significant work into code cleanup but there is still a lot to go through. Specifically:
+NEURON has accrued a lot of legacy and dead code. Over the last couple of years various developers have put significant work into code cleanup but there is still a lot to go through. Specifically:
 
 **Hackathon Goals/Tasks:**
 
 - [ ] [Get rid of incompatible licensed code](https://github.com/neuronsimulator/internal/issues/1)
 - [ ] Remove code paths that are never used and are essentially dead
 - [ ] Remove disabled code that we know will not be used again or that will be completely replaced in the future (we can always revisit it via the git history)
-- [ ] Remove branches that we won't be working on anymore, that is abandoned work
+- [ ] Remove branches that we won't be working on anymore, that are abandoned work
 
 **Preperation:**
 
