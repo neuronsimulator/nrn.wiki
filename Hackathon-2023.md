@@ -126,6 +126,7 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
   This code will at the very least be a bueprint for the NEURON code generator. In the best case it could be even refactored to provide a couple of generic classes that can be specialized for one or the other target
 - [ ] Improve code documentation of NMODL C++ code generator, maybe even so far that it could be built almost as a tutorial
 - [ ] Review nocmodl to understand what code needs to be generated, but also how can things be cleaned up / improved in the new code generation
+- [ ] Is build time an issue and worth fixing https://github.com/BlueBrain/nmodl/issues/1012 ?
 - [ ] Review parts of NEURON that are called from the generated mechanism code - are there easy opportunities to improve and/or simplify the API?
 
 </details>
