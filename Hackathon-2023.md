@@ -138,14 +138,18 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 
 During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see https://github.com/orgs/neuronsimulator/projects/3/views/1?pane=issue&itemId=5659828) started working on improvements for NEURONs Python API. Python has become over the last couple years the preferred interface for driving NEURON models and simulations for many users. While the HOC interpreter will probably have to remain the underlying engine for NEURON, we think that the Python interface should become a first-class citizen and the main programmable interface for NEURON. This item is about building on top of the work that has already been done, extending it and ideally get to a point where we can merge some of the improvements that were started last time.
 
-Some of the issues that are potentially related are documented here:
-* https://github.com/neuronsimulator/nrn/issues/1129
+**Preparatory Tasks:**
 
-The work already done can be found here:
-* https://github.com/neuronsimulator/nrn/pull/1858
+- [ ] Review some of the issues that are potentially related and documented here: https://github.com/neuronsimulator/nrn/issues/1129
+- [ ] Review the work already done and bring that PR up to date: https://github.com/neuronsimulator/nrn/pull/1858
+- [ ] Open a discussion with the previous contributors
 
-A useful documentation task that is related can be found here:
-* https://github.com/neuronsimulator/nrn/issues/2281
+**Hackathon Goals/Tasks:**
+
+- [ ] The work already done can be found here: https://github.com/neuronsimulator/nrn/pull/1858. The goal for hackathon is to get this PR merged! 
+- [ ] A useful documentation task that is related can be found here: https://github.com/neuronsimulator/nrn/issues/2281
+
+
 </details>
 
 
@@ -174,6 +178,8 @@ NEURON has accrued a lot of legacy and dead code. Over the last couple of years 
 ### Extending work in Olli's data structures
 
 A number of possible next steps have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work)
+
+
 
 <details close>
   <summary><h3>Windows support via WSL than MinGW? </h3></summary>
