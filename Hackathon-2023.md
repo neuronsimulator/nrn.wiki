@@ -175,11 +175,28 @@ NEURON has accrued a lot of legacy and dead code. Over the last couple of years 
 
 A number of possible next steps have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work)
 
-### Getting rid of mingw 
+<details close>
+  <summary><h3>Windows support via WSL than MinGW? </h3></summary>
 
-Maintaining the code and build process for mingw is a pain. While having a completely native windows build for NEURON is possible, we think that the required work is too involved and might not be worth it. Instead, using Windows Subsystem for Linux ([WSL](https://learn.microsoft.com/en-us/windows/wsl/install)) could be a great solution that would allow us to focus our efforts on maintaining our linux (and the mostly compatible mac) code and dropping all code related to mingw.
+**Background:** 
 
-The task here would be to work with windows users attending the hackathon to test neuron on WSL, its installation and use and evaluate how usable it is, what could be potential pitfalls and document those. If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using neuron on windows and pushing out mingw support.
+Maintaining the code and build process for MinGW requires a significant effort. While having a completely native Windows build for NEURON is possible, we think that the required work is too involved and might not be worth it. Instead, using Windows Subsystem for Linux ([WSL](https://learn.microsoft.com/en-us/windows/wsl/install)) could be an option that allows us to focus our efforts on maintaining our Linux (and the mostly compatible Mac) code and dropping all code related to MinGW.
+
+**Hackathon Goal:**
+
+During the hackathon, we would like to:
+
+- [ ] Work with a few Windows users attending the hackathon to test neuron on WSL, its installation and use
+- [ ] Through the discussion evaluate how usable it is, and what could be potential pitfalls and document those.
+- [ ] If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using NEURON on Windows and pushing out MinGW support.
+
+**Preparatory Tasks:**
+
+- [ ] Make sure we have one or two Windows users available during the workshop.
+- [ ] Prepare a machine with the WSL and NEURON setup
+- [ ] Already think about what could be discussed (potential issues that we know, how we could support such transition)
+
+</details>
 
 <details close>
   <summary><h3>Improving CoreNEURON's File Mode: Replace per-rank files with a single file</h3></summary>
