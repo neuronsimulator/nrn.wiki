@@ -175,10 +175,24 @@ NEURON has accrued a lot of legacy and dead code. Over the last couple of years 
 
 </details>
 
-### Extending work in Olli's data structures
+<details close>
+  <summary><h3>Tackling a few, essential SoA Data Structure todos</h3></summary>
 
-A number of possible next steps have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work)
+**Background:**
 
+Olli has provided a number of possible next steps that have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work). For the workshop, we can choose one or max two data structures related todos that are of high importance and could be a good candidate for the hackathon.
+
+**Preparation:**
+
+- [ ] Check the topics that are doable in a short window and worth hacking!
+- [ ] Start a prototype implementation before the hackathon. Contact Michael if specific help is needed. 
+
+**Hackathon Goals/Tasks:**
+
+- [ ] PR draft implementation of selected topics
+- [ ] Help to develop a good understanding of NEURON SoA data structures (e.g. discussions with Michael & Robert)
+
+</details>
 
 
 <details close>
