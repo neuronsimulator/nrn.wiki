@@ -168,6 +168,7 @@ Significant work has gone into understanding how to control NEURON from C and C+
 
 - [ ] The work already done can be found here: https://github.com/neuronsimulator/nrn/pull/2357. The goal for hackathon is to get this PR merged! 
 - [ ] We should also document the API once it is working.
+- [ ] Update the [NEURON Toolbox for MATLAB](https://github.com/mcdougallab/matlabneuroninterface) to use the new API.
 
 
 </details>
