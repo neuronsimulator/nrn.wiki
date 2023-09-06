@@ -152,6 +152,27 @@ During the 2022 Hackron @Helveg, @ramcdougal, @ferdonline and @nrnhines (see htt
 
 </details>
 
+<details close>
+  <summary><h3>Finalisation of C API for NEURON</h3></summary>
+
+**Background:**
+
+Significant work has gone into understanding how to control NEURON from C and C++ (see e.g. https://github.com/mcdougallab/neuron-c-api-demos); this work was used to implement support for running NEURON from MATLAB (see e.g. https://github.com/mcdougallab/matlabneuroninterface) Some of these examples (and the MATLAB support) was broken by [#2027](https://github.com/neuronsimulator/nrn/pull/2027) which revamped how memory was managed in NEURON. To prevent this from being an issue in the future, [#2357](https://github.com/neuronsimulator/nrn/pull/2357) was launched to formalize a C API that would allow MATLAB and other languages to interact with NEURON without needing to know details of the memory management. Most of the functionality has been implemented, but the project has stalled with no one devoting time to it. The goal here is to complete the missing pieces and get the pull request merged.
+
+**Preparatory Tasks:**
+
+- [ ] Review the issue where the original ideas were laid out (but note, this was before memory management changed): https://github.com/neuronsimulator/nrn/issues/2002
+- [ ] Review the work already done, the corresponding discussion, and bring that PR up to date: https://github.com/neuronsimulator/nrn/pull/2357
+
+**Hackathon Goals/Tasks:**
+
+- [ ] The work already done can be found here: https://github.com/neuronsimulator/nrn/pull/2357. The goal for hackathon is to get this PR merged! 
+- [ ] We should also document the API once it is working.
+
+
+</details>
+
+
 
 <details close>
   <summary><h3>Code cleanup: dead-code removal, one way to do one thing</h3></summary>
@@ -309,6 +330,7 @@ This will be a big task, maybe not as big as changing the data structures, but s
 
 **Things to consider:**
 - Check what problems we are solving and if the same is shared by other devs (Robert/Michael)
+- The role of [#2357](https://github.com/neuronsimulator/nrn/pull/2357) which would provide a stable API, and is based on the work done for the [NEURON toolbox for MATLAB](https://github.com/mcdougallab/matlabneuroninterface). Consider connecting to this API rather than trying to worry about NEURON's internal interface, which largely masks the class-object relationship of the interface.
 - How complex is this task, and can we realistically get it done in a few weeks or maybe 1-2 months max?
 - The current bindings might be considered "old," but they're mostly stable and only need minor changes rarely?
 
