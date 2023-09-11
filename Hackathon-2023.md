@@ -216,30 +216,6 @@ Olli has provided a number of possible next steps that have been described here:
 
 </details>
 
-
-<details close>
-  <summary><h3>Windows support via WSL than MinGW? </h3></summary>
-
-**Background:** 
-
-Maintaining the code and build process for MinGW requires a significant effort. While having a completely native Windows build for NEURON is possible, we think that the required work is too involved and might not be worth it. Instead, using Windows Subsystem for Linux ([WSL](https://learn.microsoft.com/en-us/windows/wsl/install)) could be an option that allows us to focus our efforts on maintaining our Linux (and the mostly compatible Mac) code and dropping all code related to MinGW.
-
-**Hackathon Goal:**
-
-During the hackathon, we would like to:
-
-- [ ] Work with a few Windows users attending the hackathon to test neuron on WSL, its installation and use
-- [ ] Through the discussion evaluate how usable it is, and what could be potential pitfalls and document those.
-- [ ] If, with some minor extra work, this is working well could then decide on a timeline to start pushing the new way of using NEURON on Windows and pushing out MinGW support.
-
-**Preparatory Tasks:**
-
-- [ ] Make sure we have one or two Windows users available during the workshop.
-- [ ] Prepare a machine with the WSL and NEURON setup
-- [ ] Already think about what could be discussed (potential issues that we know, how we could support such transition)
-
-</details>
-
 <details close>
   <summary><h3>Improving CoreNEURON's File Mode: Replace per-rank files with a single file</h3></summary>
 
@@ -338,6 +314,7 @@ This will be a big task, maybe not as big as changing the data structures, but s
 
 </details>
 
+- native windows builds. Explore if a python bdist wheel is easily achievable, look into dynamic library loading on Windows that could get us one step further to a native build (without IV support, that will need to be looked at separately)
 - [PIN](https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html) tool for neuron to build call graph, discover dead code, etc.
 - Try out [sonarsource](https://www.sonarsource.com/)
 
