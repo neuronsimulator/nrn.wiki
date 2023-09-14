@@ -3,6 +3,7 @@
 **Schedule:** September 25-28, 2023 (Monday - Thursday), 8:30 AM to 5:00 PM
 
 **Venue:** Yale School of Medicine: Steiner Room, SHM L-210, 333 Cedar St, New Haven, CT
+![PXL_20230627_190943119](https://github.com/neuronsimulator/nrn/assets/4395729/8ca4598a-7389-45a6-b581-74afec80683e)
 
 
 # Program
