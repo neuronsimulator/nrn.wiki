@@ -205,6 +205,10 @@ NEURON has accrued a lot of legacy and dead code. Over the last couple of years 
 
 Olli has provided a number of possible next steps that have been described here: [Data Structures / Future Work](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#future-work). For the workshop, we can choose one or max two data structures related todos that are of high importance and could be a good candidate for the hackathon.
 
+Possible tasks to work on are:
+* [Reduce indirection when MOD files use diam and area #2417](https://github.com/neuronsimulator/nrn/issues/2417)
+* [Eliminate the need for literal_value & improvement in ion indices reference in mod files](https://nrn.readthedocs.io/en/latest/dev/data-structures.html#eliminate-the-need-for-literal-value) : Avoid the need for holding literal value by remove need for `_ppvar` (TODO: create ticket with more information based on Olli's recording)
+
 **Preparation:**
 
 - [ ] Check the topics that are doable in a short window and worth hacking!
