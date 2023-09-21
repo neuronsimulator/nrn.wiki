@@ -10,6 +10,9 @@
 
 This is just a proposal to initiate the discussion!
 
+[Slide Deck](https://docs.google.com/presentation/d/1_hJcjgyqZpP5MFUaxRApmtpuC0PbDXP-2l_f5r3BqTQ/edit#slide=id.gd1bf8d60a4_0_0)
+
+
 ## Monday
 
 **8:30 AM: Welcome (15 mins)**
