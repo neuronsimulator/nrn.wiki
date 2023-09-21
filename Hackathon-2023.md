@@ -6,99 +6,13 @@
 ![PXL_20230627_190943119](https://github.com/neuronsimulator/nrn/assets/4395729/8ca4598a-7389-45a6-b581-74afec80683e)
 
 
-# Program
-
-This is just a proposal to initiate the discussion!
-
 [Slide Deck](https://docs.google.com/presentation/d/1_hJcjgyqZpP5MFUaxRApmtpuC0PbDXP-2l_f5r3BqTQ/edit#slide=id.gd1bf8d60a4_0_0)
 
+# Program
 
-## Monday
+We are confirming few external speakers but the structure of the event would look like:
 
-**8:30 AM: Welcome (15 mins)**
-
-Welcome & Logistics - Michael & Robert
-
-**8:45 AM: Opening Session (Optional, 30 mins)**
-
-Inviting 2-3 prominent **external** NEURON users/labs to share their NEURON use cases and provide feedback on challenges and wishlists for NEURON's future development. The presentations could have a predefined structure to address specific questions of our interest.
-
-- Talk 1: NEURON Usage @ Allen, Feedback, and Wishlist
-- Talk 2: NEURON Usage @ ..., Feedback, and Wishlist
-
-**9:15 AM: Hackathon Goals (15 mins)**
-
-An overview of the proposed technical projects and the objectives for the hackathon. Participants are also welcome to work on other tasks if they haven't proposed a topic.
-
-**9:30 AM - 12:00 PM: Hack (2 hours)**
-
-**12:00 PM - 1:00 PM: Lunch (1 hour)**
-
-**1:00 PM - 4:00 PM: Hack (3 hours)**
-
-**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
-
-**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
-
-A brief summary of each work package, including achievements, challenges faced, and suggestions for smoother progress.
-
-**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
-
-Brief talks and demos to share knowledge about NEURON development.
-
-- Talk 1
-- Talk 2
-
-## Tuesday
-
-**8:30 AM - 12:00 PM: Hack (3.5 hours)**
-
-**12:00 PM - 1:00 PM: Lunch (1 hour)**
-
-**1:00 PM - 3:45 PM: Hack (2:45 hours)**
-
-**3:45 PM - 4:00 PM: Coffee Break (15 mins)**
-
-**4:00 PM - 4:45 PM: Hack (45 min)**
-
-**4:45 PM - 5:00 PM: Daily Recap (15 mins)**
-
-## Wednesday
-
-**8:30 AM - 12:00 PM: Hack (3.5 hours)**
-
-**12:00 PM - 1:30 PM: Hackathon Lunch (1.5 hour)**
-
-An extended lunch break, involving all participants of the hackathon.
-
-**1:00 PM - 4:00 PM: Hack (3 hours)**
-
-**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
-
-**4:15 PM - 4:30 PM: Daily Recap (15 mins)**
-
-**4:30 PM - 5:00 PM: Lightning Talks (30 mins)**
-
-- Talk 1
-- Talk 2
-
-### Thursday
-
-**8:30 AM - 12:00 PM: Hack (~3 hours)**
-
-**12:00 PM - 1:00 PM: Lunch (1 hour)**
-
-**1:00 PM - 2:00 PM: Hack (1 hour)**
-
-**2:00 PM - 4:00 PM: Presentations (2 hours)**
-
-A short presentation (10-15 mins) covering achievements, current status, and next steps.
-
-**4:00 PM - 4:15 PM: Coffee Break (15 mins)**
-
-**4:15 PM - 4:45 PM: Next Steps / Discussions**
-
-**4:45 PM - 5:00 PM: Closing Remarks**
+<img width="816" alt="image" src="https://github.com/neuronsimulator/nrn/assets/666852/89731d47-747a-464c-8860-d292f16252bb">
 
 ____________________________________________________________
 
