@@ -14,6 +14,11 @@ We are confirming few external speakers but the structure of the event would loo
 
 <img width="816" alt="image" src="https://github.com/neuronsimulator/nrn/assets/666852/89731d47-747a-464c-8860-d292f16252bb">
 
+Extra room reservations for small group hacking are:<br>
+Mon 2-4 E37<br>
+Tue 1:30-4:45 E37<br>
+Wed 1-4 E37<br>
+Thurs 8:30-12 E36
 ____________________________________________________________
 
 
