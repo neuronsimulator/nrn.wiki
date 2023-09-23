@@ -18,7 +18,7 @@ Extra room reservations for small group hacking are:<br>
 Mon 9-11 E37       2-4 E37<br>
 Tue 8:30-12 E23    1:30-4:45 E37<br>
 Wed 8:30-12 E24    1-4 E37<br>
-Thurs 8:30-12 E24   E36
+Thurs 8:30-12 E24  1-2 E36
 ____________________________________________________________
 
 
