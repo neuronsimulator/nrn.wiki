@@ -50,7 +50,7 @@ Currently NMODL code is generated using the old nocmold transpiler. Meanwhile th
 - [ ] Improve code documentation of NMODL C++ code generator, maybe even so far that it could be built almost as a tutorial
 - [ ] Review nocmodl to understand what code needs to be generated, but also how can things be cleaned up / improved in the new code generation
 - [ ] Is build time an issue and worth fixing https://github.com/BlueBrain/nmodl/issues/1012 ?
-- [ ] Review parts of NEURON that are called from the generated mechanism code - are there easy opportunities to improve and/or simplify the API?
+- [ ] Review parts of NEURON that are called from the generated mechanism code - are there easy opportunities to improve and/or simplify the API? (See also [#2357](https://github.com/neuronsimulator/nrn/pull/2357))
 
 </details>
 
