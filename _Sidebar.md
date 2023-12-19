@@ -1,6 +1,7 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * [Sept 2023 Hackathon at Yale](https://github.com/neuronsimulator/nrn/wiki/Hackathon-2023)
 * NEURON developer meetings
+  * [December 2023](https://github.com/neuronsimulator/nrn/wiki/December-2023)
   * [October 2023](https://github.com/neuronsimulator/nrn/wiki/October-2023)
   * [August 2023](https://github.com/neuronsimulator/nrn/wiki/August-2023)
   * [July 2023](https://github.com/neuronsimulator/nrn/wiki/July-2023)
