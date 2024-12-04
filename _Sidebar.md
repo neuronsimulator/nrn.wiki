@@ -1,16 +1,21 @@
 * [Home](https://github.com/neuronsimulator/nrn/wiki)
 * [Sept 2023 Hackathon at Yale](https://github.com/neuronsimulator/nrn/wiki/Hackathon-2023)
 * NEURON developer meetings
-  * [December 2023](https://github.com/neuronsimulator/nrn/wiki/December-2023)
-  * [October 2023](https://github.com/neuronsimulator/nrn/wiki/October-2023)
-  * [August 2023](https://github.com/neuronsimulator/nrn/wiki/August-2023)
-  * [July 2023](https://github.com/neuronsimulator/nrn/wiki/July-2023)
-  * [June 2023](https://github.com/neuronsimulator/nrn/wiki/June-2023)
-  * [May 2023](https://github.com/neuronsimulator/nrn/wiki/May-2023)
-  * [April 2023](https://github.com/neuronsimulator/nrn/wiki/April-2023)
-  * [March 2023](https://github.com/neuronsimulator/nrn/wiki/March-2023)
-  * [February 2023](https://github.com/neuronsimulator/nrn/wiki/February-2023)
-  * [January 2023](https://github.com/neuronsimulator/nrn/wiki/January-2023)
+  * <details>
+    <summary>2023</summary>
+
+    * [December 2023](https://github.com/neuronsimulator/nrn/wiki/December-2023)
+    * [October 2023](https://github.com/neuronsimulator/nrn/wiki/October-2023)
+    * [August 2023](https://github.com/neuronsimulator/nrn/wiki/August-2023)
+    * [July 2023](https://github.com/neuronsimulator/nrn/wiki/July-2023)
+    * [June 2023](https://github.com/neuronsimulator/nrn/wiki/June-2023)
+    * [May 2023](https://github.com/neuronsimulator/nrn/wiki/May-2023)
+    * [April 2023](https://github.com/neuronsimulator/nrn/wiki/April-2023)
+    * [March 2023](https://github.com/neuronsimulator/nrn/wiki/March-2023)
+    * [February 2023](https://github.com/neuronsimulator/nrn/wiki/February-2023)
+    * [January 2023](https://github.com/neuronsimulator/nrn/wiki/January-2023)
+
+    </details>
 
   * <details>
     <summary>2022</summary>
