@@ -68,3 +68,6 @@
     * [December 2020](https://github.com/neuronsimulator/nrn/wiki/December-2020)
 
    </details>
+
+* Miscellaneous
+  * [Updating PyPI credentials on Azure](https://github.com/neuronsimulator/nrn/wiki/Updating-PyPI-credentials-on-Azure)
