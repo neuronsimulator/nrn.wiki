@@ -72,3 +72,4 @@
 * Miscellaneous
   * [Updating PyPI credentials on Azure](https://github.com/neuronsimulator/nrn/wiki/Updating-PyPI-credentials-on-Azure)
   * [Freeing up space on PyPI for nightly wheels](https://github.com/neuronsimulator/nrn/wiki/Freeing-up-space-on-PyPI-for-nightly-wheels)
+  * [Running manual CI workflows on non-main branches via GitHub CLI](https://github.com/neuronsimulator/nrn/wiki/Running-manual-CI-workflows-on-non%E2%80%90main-branches-via-GitHub-CLI)
