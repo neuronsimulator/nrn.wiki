@@ -71,3 +71,4 @@
 
 * Miscellaneous
   * [Updating PyPI credentials on Azure](https://github.com/neuronsimulator/nrn/wiki/Updating-PyPI-credentials-on-Azure)
+  * [Freeing up space on PyPI for nightly wheels](https://github.com/neuronsimulator/nrn/wiki/Freeing-up-space-on-PyPI-for-nightly-wheels)
