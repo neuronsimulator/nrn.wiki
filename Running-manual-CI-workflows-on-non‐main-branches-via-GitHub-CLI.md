@@ -1,6 +1,6 @@
 ## Context
 
-GitHub CI workflows in the repository that have the condition `on: workflow_dispatch` can be run manually. However, the GitHub website will only display workflows that are also available on the main branch of the repository (currently `master`). To be able to run workflows that have the `on: workflow_dispatch` condition, but are not on the main branch, one must use the GitHub CLI.
+GitHub CI workflows in the repository that have the condition `on: workflow_dispatch` can be run manually. However, the GitHub website will only display workflows that are also available on the main branch of the repository (currently `master`). To be able to run workflows that have the `on: workflow_dispatch` condition, but are not on the main branch, one must use the GitHub CLI. The primary use of this is to be able to test pull requests (PRs) or standalone branches without launching the full CI suite, possibly with a custom configuration.
 
 ## Procedure
 
